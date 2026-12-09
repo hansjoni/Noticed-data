@@ -1,8 +1,536 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:21:58.590Z",
-  "version": "df71fbf5d6d052984f439e2235fc4a7d664ecb8379eba3957991c37985faaba1",
+  "generatedAt": "2026-12-09T14:25:27.054Z",
+  "version": "4699fc1a622c0fcdd12ae114a56ebd4355033b22d17b9c1b2d908eba80c86208",
   "records": [
+    {
+      "id": "dk-authority-dk-9ffa2417-875f-4b04-8945-16e29a2c4626",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-9ffa2417-875f-4b04-8945-16e29a2c4626",
+      "warningNumber": "NM-1218-26 (T)",
+      "status": "active",
+      "publishedAt": "2026-12-09T11:24:30.000Z",
+      "updatedAt": "2026-12-09T11:24:30.000Z",
+      "titleIs": "NM-1218-26 (T) · Denmark. The Sound. Københavns Havn. Kalvebodbroen. Light unlit.",
+      "titleEn": "NM-1218-26 (T) · Denmark. The Sound. Københavns Havn. Kalvebodbroen. Light unlit.",
+      "bodyIs": "Københavns Havn. Kalvebodbroen\nLight unlit\nUntil further notice, the lights in position 1) and 2) are unlit.\n1)\n55° 36.843'N - 012° 30.678'E\nKalvebodbroen Fl.G.3s\n2)\n55° 36.832'N - 012° 30.663'E\nKalvebodbroen Fl.G.3s\nSource: DEMA 26 November 2026\nCharts: 145, 141, 103, 102",
+      "bodyEn": "Københavns Havn. Kalvebodbroen\nLight unlit\nUntil further notice, the lights in position 1) and 2) are unlit.\n1)\n55° 36.843'N - 012° 30.678'E\nKalvebodbroen Fl.G.3s\n2)\n55° 36.832'N - 012° 30.663'E\nKalvebodbroen Fl.G.3s\nSource: DEMA 26 November 2026\nCharts: 145, 141, 103, 102",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 55.61404999999999,
+            "longitude": 12.511300000000002
+          },
+          {
+            "latitude": 55.61386666666667,
+            "longitude": 12.511050000000001
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-d7873710-abaf-432d-be0c-a7cf7b05a9b3",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-d7873710-abaf-432d-be0c-a7cf7b05a9b3",
+      "warningNumber": "NM-1217-26 (T)",
+      "status": "active",
+      "publishedAt": "2026-12-09T11:15:50.000Z",
+      "updatedAt": "2026-12-09T11:15:50.000Z",
+      "titleIs": "NM-1217-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
+      "titleEn": "NM-1217-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
+      "bodyIs": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 50 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 8 December 2026\nCharts: 131, 102",
+      "bodyEn": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 50 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 8 December 2026\nCharts: 131, 102",
+      "category": "cable-or-pipeline",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.0922195,
+            "longitude": 12.485202999999998
+          },
+          {
+            "latitude": 56.09646380000001,
+            "longitude": 12.486678333333336
+          },
+          {
+            "latitude": 56.09769840000001,
+            "longitude": 12.488783833333333
+          },
+          {
+            "latitude": 56.11608018333337,
+            "longitude": 12.538317666666666
+          },
+          {
+            "latitude": 56.11402718333335,
+            "longitude": 12.542512666666667
+          },
+          {
+            "latitude": 56.09388118333334,
+            "longitude": 12.496875833333334
+          },
+          {
+            "latitude": 56.09145938333336,
+            "longitude": 12.494621166666668
+          },
+          {
+            "latitude": 56.091400300000004,
+            "longitude": 12.489282166666667
+          },
+          {
+            "latitude": 56.0922195,
+            "longitude": 12.485202999999998
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-2606ec1e-0b17-4070-90c1-918df5cff4b2",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-2606ec1e-0b17-4070-90c1-918df5cff4b2",
+      "warningNumber": "NM-1216-26",
+      "status": "active",
+      "publishedAt": "2026-12-09T11:14:38.000Z",
+      "updatedAt": "2026-12-09T11:14:38.000Z",
+      "titleIs": "NM-1216-26 · Denmark. The Sound. Københavns Havn. Kronløbet. Construction work completed. Buoyed prohibited area withdrawn.",
+      "titleEn": "NM-1216-26 · Denmark. The Sound. Københavns Havn. Kronløbet. Construction work completed. Buoyed prohibited area withdrawn.",
+      "bodyIs": "Københavns Havn. Kronløbet\nConstruction work completed. Buoyed prohibited area withdrawn.\nThe buoyed prohibited area in an area bounded by a line through positions 1) - 6) has been canceled ant the buoyage has been withdrawn as stated.\n1)\n55° 43.232'N - 012° 38.150'E\npier\n2)\n55° 43.211'N - 012° 38.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.167'N - 012° 38.094'E\nyellow spar buoy with cross topmark\n4)\n55° 43.122'N - 012° 37.999'E\nyellow spar buoy with cross topmark\n5)\n55° 43.080'N - 012° 37.908'E\nyellow spar buoy with cross topmark\n6)\n55° 43.104'N - 012° 37.872'E\npier\nSource: By & Havn and DEMA 8 December 2026\nCharts: 134, 133, 131",
+      "bodyEn": "Københavns Havn. Kronløbet\nConstruction work completed. Buoyed prohibited area withdrawn.\nThe buoyed prohibited area in an area bounded by a line through positions 1) - 6) has been canceled ant the buoyage has been withdrawn as stated.\n1)\n55° 43.232'N - 012° 38.150'E\npier\n2)\n55° 43.211'N - 012° 38.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.167'N - 012° 38.094'E\nyellow spar buoy with cross topmark\n4)\n55° 43.122'N - 012° 37.999'E\nyellow spar buoy with cross topmark\n5)\n55° 43.080'N - 012° 37.908'E\nyellow spar buoy with cross topmark\n6)\n55° 43.104'N - 012° 37.872'E\npier\nSource: By & Havn and DEMA 8 December 2026\nCharts: 134, 133, 131",
+      "category": "works",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.72053333333332,
+            "longitude": 12.635833333333334
+          },
+          {
+            "latitude": 55.720183333333324,
+            "longitude": 12.6365
+          },
+          {
+            "latitude": 55.719449999999966,
+            "longitude": 12.6349
+          },
+          {
+            "latitude": 55.71870000000001,
+            "longitude": 12.633316666666667
+          },
+          {
+            "latitude": 55.71800000000002,
+            "longitude": 12.6318
+          },
+          {
+            "latitude": 55.7184,
+            "longitude": 12.6312
+          },
+          {
+            "latitude": 55.72053333333332,
+            "longitude": 12.635833333333334
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-788fc488-21db-4858-93ea-a21b95f82be9",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-788fc488-21db-4858-93ea-a21b95f82be9",
+      "warningNumber": "NM-1215-26 (P)",
+      "status": "active",
+      "publishedAt": "2026-12-09T11:10:24.000Z",
+      "updatedAt": "2026-12-09T11:10:24.000Z",
+      "titleIs": "NM-1215-26 (P) · Denmark. The Waters South of Zealand. Kalvehave. Cable Lights will be discontinued.",
+      "titleEn": "NM-1215-26 (P) · Denmark. The Waters South of Zealand. Kalvehave. Cable Lights will be discontinued.",
+      "bodyIs": "Kalvehave\nCable Lights will be discontinued\nIn week 50 2026, the cable lights and beacons in positions 1) and 2) will be discontinued and removed.\n1)\n54° 59.966'N - 012° 10.157'E\nKalvehave Cable Rear Light, F.R/F.W\n2)\n54° 59.948'N - 012° 10.182'E\nKalvehave Cable Front Light, F.R\nSource: NEXEL 1 December 2026\nCharts: 152, 151",
+      "bodyEn": "Kalvehave\nCable Lights will be discontinued\nIn week 50 2026, the cable lights and beacons in positions 1) and 2) will be discontinued and removed.\n1)\n54° 59.966'N - 012° 10.157'E\nKalvehave Cable Rear Light, F.R/F.W\n2)\n54° 59.948'N - 012° 10.182'E\nKalvehave Cable Front Light, F.R\nSource: NEXEL 1 December 2026\nCharts: 152, 151",
+      "category": "cable-or-pipeline",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 54.99942923026873,
+            "longitude": 12.169285792986551
+          },
+          {
+            "latitude": 54.9991301276587,
+            "longitude": 12.169701905091605
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-b67f1e38-13df-4690-8167-4386ac0636e5",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-b67f1e38-13df-4690-8167-4386ac0636e5",
+      "warningNumber": "NM-1214-26",
+      "status": "active",
+      "publishedAt": "2026-12-09T10:50:27.000Z",
+      "updatedAt": "2026-12-09T10:50:27.000Z",
+      "titleIs": "NM-1214-26 · Denmark. The North Sea. Jyske Rev W. Seabed survey completed.",
+      "titleEn": "NM-1214-26 · Denmark. The North Sea. Jyske Rev W. Seabed survey completed.",
+      "bodyIs": "Jyske Rev W\nSeabed survey completed\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nSource: TotalEnergies EP Danmark A/S 9 December 2026\nCharts: 93",
+      "bodyEn": "Jyske Rev W\nSeabed survey completed\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nSource: TotalEnergies EP Danmark A/S 9 December 2026\nCharts: 93",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          },
+          {
+            "latitude": 56.79620000000003,
+            "longitude": 7.117166666666668
+          },
+          {
+            "latitude": 56.798249999999996,
+            "longitude": 7.055116666666667
+          },
+          {
+            "latitude": 56.832300000000004,
+            "longitude": 7.058800000000001
+          },
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          },
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-84bd6773-1259-42a9-9cbc-a871552e7645",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-84bd6773-1259-42a9-9cbc-a871552e7645",
+      "warningNumber": "NM-1213-26",
+      "status": "active",
+      "publishedAt": "2026-12-09T10:49:16.000Z",
+      "updatedAt": "2026-12-09T10:49:16.000Z",
+      "titleIs": "NM-1213-26 · Denmark. The North Sea. Siri Felt S. Seabed survey completed.",
+      "titleEn": "NM-1213-26 · Denmark. The North Sea. Siri Felt S. Seabed survey completed.",
+      "bodyIs": "Siri Felt S\nSeabed survey completed\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nSource: TotalEnergies EP Danmark A/S 9 December 2026\nCharts: 93",
+      "bodyEn": "Siri Felt S\nSeabed survey completed\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nSource: TotalEnergies EP Danmark A/S 9 December 2026\nCharts: 93",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          },
+          {
+            "latitude": 56.3903333333333,
+            "longitude": 4.8097216666666665
+          },
+          {
+            "latitude": 56.40994499999999,
+            "longitude": 5.122945
+          },
+          {
+            "latitude": 56.397999999999996,
+            "longitude": 5.219916666666666
+          },
+          {
+            "latitude": 56.39358333333334,
+            "longitude": 5.244833333333333
+          },
+          {
+            "latitude": 56.37291666666667,
+            "longitude": 5.233721666666667
+          },
+          {
+            "latitude": 56.36713833333337,
+            "longitude": 4.7995
+          },
+          {
+            "latitude": 56.37566666666666,
+            "longitude": 4.781278333333332
+          },
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          },
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-cef98e80-64df-42c0-a3b4-de5477254684",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-cef98e80-64df-42c0-a3b4-de5477254684",
+      "warningNumber": "NM-1212-26 (T)",
+      "status": "active",
+      "publishedAt": "2026-12-09T09:19:18.000Z",
+      "updatedAt": "2026-12-09T09:19:18.000Z",
+      "titleIs": "NM-1212-26 (T) · Denmark. Kattegat. Asaa Havn. Harbour closed for traffic. Lights unlit.",
+      "titleEn": "NM-1212-26 (T) · Denmark. Kattegat. Asaa Havn. Harbour closed for traffic. Lights unlit.",
+      "bodyIs": "Asaa Havn\nHarbour closed for traffic. Lights unlit.\nUntil 1 May 2027, the harbour in position 1) is closed for traffic due to silting of the channel.\nThe buoyage in the approach cannot be expected to be on station.\nThe lights in positions 2) - 5) are unlit.\n1)\n57° 08.628'N - 010° 25.700'E\nAsaa Havn\n2)\n57° 08.624'N - 010° 25.736'E\nMole head light, F.R.\n3)\n57° 08.633'N - 010° 25.720'E\nMole head light, F.G.\n4)\n57° 08.619'N - 010° 25.628'E\nFront light, F.W\n5)\n57° 08.607'N - 010° 25.523'E\nRear light, F.W\nSource: Asaa Havn 8 December 2026\nCharts: 123, 101",
+      "bodyEn": "Asaa Havn\nHarbour closed for traffic. Lights unlit.\nUntil 1 May 2027, the harbour in position 1) is closed for traffic due to silting of the channel.\nThe buoyage in the approach cannot be expected to be on station.\nThe lights in positions 2) - 5) are unlit.\n1)\n57° 08.628'N - 010° 25.700'E\nAsaa Havn\n2)\n57° 08.624'N - 010° 25.736'E\nMole head light, F.R.\n3)\n57° 08.633'N - 010° 25.720'E\nMole head light, F.G.\n4)\n57° 08.619'N - 010° 25.628'E\nFront light, F.W\n5)\n57° 08.607'N - 010° 25.523'E\nRear light, F.W\nSource: Asaa Havn 8 December 2026\nCharts: 123, 101",
+      "category": "closure",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 57.1438,
+            "longitude": 10.428333333333333
+          },
+          {
+            "latitude": 57.14373333333333,
+            "longitude": 10.428933333333331
+          },
+          {
+            "latitude": 57.14388333333335,
+            "longitude": 10.428666666666665
+          },
+          {
+            "latitude": 57.14365000000001,
+            "longitude": 10.427133333333334
+          },
+          {
+            "latitude": 57.14345,
+            "longitude": 10.425383333333333
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-cb8cca24-18db-4be3-a753-f9933a49e753",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-cb8cca24-18db-4be3-a753-f9933a49e753",
+      "warningNumber": "NM-1211-26 (T)",
+      "status": "active",
+      "publishedAt": "2026-12-09T09:17:55.000Z",
+      "updatedAt": "2026-12-09T09:17:55.000Z",
+      "titleIs": "NM-1211-26 (T) · Denmark. The Waters South of Zealand. Guldborg Sund. Diving operations. Bridge span closed for passage.",
+      "titleEn": "NM-1211-26 (T) · Denmark. The Waters South of Zealand. Guldborg Sund. Diving operations. Bridge span closed for passage.",
+      "bodyIs": "Guldborg Sund.\nDiving operations. Bridge span closed for passage\nIn the period 18 - 22 January 2027 , diving operations will be carried out in the passage span of the bridge in the mentioned position.\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nThe passage span will be closed for all traffic during the period.\nThe tug »AKSEL« will be present during the work and can be contacted on VHF channel 16.\nSource: MT Højgaard Danmark A/S and BRS 9 December 2026\nCharts: 163, 197, 160",
+      "bodyEn": "Guldborg Sund.\nDiving operations. Bridge span closed for passage\nIn the period 18 - 22 January 2027 , diving operations will be carried out in the passage span of the bridge in the mentioned position.\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nThe passage span will be closed for all traffic during the period.\nThe tug »AKSEL« will be present during the work and can be contacted on VHF channel 16.\nSource: MT Højgaard Danmark A/S and BRS 9 December 2026\nCharts: 163, 197, 160",
+      "category": "closure",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 54.758849999999995,
+            "longitude": 11.8662
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-217e759f-e9aa-4a89-b2f7-6ee8e341069f",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-217e759f-e9aa-4a89-b2f7-6ee8e341069f",
+      "warningNumber": "NM-1210-26 (P)",
+      "status": "active",
+      "publishedAt": "2026-12-09T09:06:42.000Z",
+      "updatedAt": "2026-12-09T09:06:42.000Z",
+      "titleIs": "NM-1210-26 (P) · Denmark. Kattegat. Hov Røn E. Stone reef to be established. Buoyage deployed.",
+      "titleEn": "NM-1210-26 (P) · Denmark. Kattegat. Hov Røn E. Stone reef to be established. Buoyage deployed.",
+      "bodyIs": "Hov Røn E\nStone reef to be established. Buoyage deployed\nUntil 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10). Buoyage as mentioned has been deployed in positions 4), 9) and 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\nyellow spar buoy with cross topmark\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\nyellow spar buoy with cross topmark\n10)\n55° 54.105'N - 010° 18.013'E\nyellow spar buoy with cross topmark\nDepths down to 1m can be expected in the area.\nThe work is being carried out from the vessel » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 8 December 2026\nCharts: 114, 112",
+      "bodyEn": "Hov Røn E\nStone reef to be established. Buoyage deployed\nUntil 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10). Buoyage as mentioned has been deployed in positions 4), 9) and 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\nyellow spar buoy with cross topmark\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\nyellow spar buoy with cross topmark\n10)\n55° 54.105'N - 010° 18.013'E\nyellow spar buoy with cross topmark\nDepths down to 1m can be expected in the area.\nThe work is being carried out from the vessel » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 8 December 2026\nCharts: 114, 112",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.300216666666667
+          },
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.30705
+          },
+          {
+            "latitude": 55.914366666666666,
+            "longitude": 10.30705
+          },
+          {
+            "latitude": 55.914366666666666,
+            "longitude": 10.309283333333333
+          },
+          {
+            "latitude": 55.91016666666667,
+            "longitude": 10.309283333333333
+          },
+          {
+            "latitude": 55.91016666666667,
+            "longitude": 10.302366666666666
+          },
+          {
+            "latitude": 55.9035,
+            "longitude": 10.302366666666666
+          },
+          {
+            "latitude": 55.9035,
+            "longitude": 10.311883333333334
+          },
+          {
+            "latitude": 55.90175,
+            "longitude": 10.311883333333334
+          },
+          {
+            "latitude": 55.90175,
+            "longitude": 10.300216666666667
+          },
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.300216666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-a3f92387-8a90-4e52-b8e3-44337e3fcc6e",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-a3f92387-8a90-4e52-b8e3-44337e3fcc6e",
+      "warningNumber": "NM-1209-26 (P)",
+      "status": "active",
+      "publishedAt": "2026-12-09T08:45:54.000Z",
+      "updatedAt": "2026-12-09T08:45:54.000Z",
+      "titleIs": "NM-1209-26 (P) · Denmark. Kattegat. Søby Rev E. Stone reef to be established, Buoyage deployed.",
+      "titleEn": "NM-1209-26 (P) · Denmark. Kattegat. Søby Rev E. Stone reef to be established, Buoyage deployed.",
+      "bodyIs": "Søby Rev E\nStone reef to be established, Buoyage deployed\nUntil 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4). Buoyage as mentioned has been deployed in positions 2) - 4).\n1)\n55° 53.100'N - 010° 15.550'E\n2)\n55° 53.100'N - 010° 15.750'E\nyellow spar buoy with cross topmark\n3)\n55° 52.700'N - 010° 15.750'E\nyellow spar buoy with cross topmark\n4)\n55° 52.700'N - 010° 15.550'E\nyellow spar buoy with cross topmark\nDepths down to 1m can be expected in the area.\nThe work is being carried out from the vessel » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 8 December 2026\nCharts: 114, 112",
+      "bodyEn": "Søby Rev E\nStone reef to be established, Buoyage deployed\nUntil 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4). Buoyage as mentioned has been deployed in positions 2) - 4).\n1)\n55° 53.100'N - 010° 15.550'E\n2)\n55° 53.100'N - 010° 15.750'E\nyellow spar buoy with cross topmark\n3)\n55° 52.700'N - 010° 15.750'E\nyellow spar buoy with cross topmark\n4)\n55° 52.700'N - 010° 15.550'E\nyellow spar buoy with cross topmark\nDepths down to 1m can be expected in the area.\nThe work is being carried out from the vessel » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 8 December 2026\nCharts: 114, 112",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.88499999999996,
+            "longitude": 10.259166666666667
+          },
+          {
+            "latitude": 55.88499999999996,
+            "longitude": 10.262499999999998
+          },
+          {
+            "latitude": 55.87833333333333,
+            "longitude": 10.262499999999998
+          },
+          {
+            "latitude": 55.87833333333333,
+            "longitude": 10.259166666666667
+          },
+          {
+            "latitude": 55.88499999999996,
+            "longitude": 10.259166666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-bf25798c-3b5f-43e5-a5aa-6ac42da47b7b",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-bf25798c-3b5f-43e5-a5aa-6ac42da47b7b",
+      "warningNumber": "NM-1208-26",
+      "status": "active",
+      "publishedAt": "2026-12-09T07:51:50.000Z",
+      "updatedAt": "2026-12-09T07:51:50.000Z",
+      "titleIs": "NM-1208-26 · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage permanently unlit.",
+      "titleEn": "NM-1208-26 · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage permanently unlit.",
+      "bodyIs": "Vejle Fjord. Træskohage W\nBuoyage permanently unlit.\nThe buoyage in positions 1) - 4) is permanently unlit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: DEMA 3 December and Vejle Fjordhave 8 December 2026\nCharts: 157, 114, 103",
+      "bodyEn": "Vejle Fjord. Træskohage W\nBuoyage permanently unlit.\nThe buoyage in positions 1) - 4) is permanently unlit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: DEMA 3 December and Vejle Fjordhave 8 December 2026\nCharts: 157, 114, 103",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 55.68671666666667,
+            "longitude": 9.727283333333334
+          },
+          {
+            "latitude": 55.685766666666666,
+            "longitude": 9.729533333333332
+          },
+          {
+            "latitude": 55.68485,
+            "longitude": 9.728466666666666
+          },
+          {
+            "latitude": 55.6859,
+            "longitude": 9.72625
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
+    {
+      "id": "dk-authority-dk-8fd2db37-2d66-4b03-99e0-449069937edb",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-8fd2db37-2d66-4b03-99e0-449069937edb",
+      "warningNumber": "NM-1207-26",
+      "status": "active",
+      "publishedAt": "2026-12-09T06:25:59.000Z",
+      "updatedAt": "2026-12-09T06:25:59.000Z",
+      "titleIs": "NM-1207-26 · Denmark. Kattegat. Skagen Havn. Port regulation.",
+      "titleEn": "NM-1207-26 · Denmark. Kattegat. Skagen Havn. Port regulation.",
+      "bodyIs": "Skagen Havn\nPort regulation\nDanish Civil Aviation and Railway Authority ha s 7 December 2026 2026 , provided a new port regulation for the port in the mentioned position.\n57° 42.907'N - 010° 35.615'E, Skagen Havn.\nThe regulation enters into force 5 January 2027\nInformation regarding the content of the port regulation can be obtained at the port authority.\nSource: TS 7 December 2026\nCharts: 101, 100, 92",
+      "bodyEn": "Skagen Havn\nPort regulation\nDanish Civil Aviation and Railway Authority ha s 7 December 2026 2026 , provided a new port regulation for the port in the mentioned position.\n57° 42.907'N - 010° 35.615'E, Skagen Havn.\nThe regulation enters into force 5 January 2027\nInformation regarding the content of the port regulation can be obtained at the port authority.\nSource: TS 7 December 2026\nCharts: 101, 100, 92",
+      "category": "other",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 57.71511666666667,
+            "longitude": 10.593583333333333
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
+    },
     {
       "id": "dk-authority-dk-ce483c6a-9d3f-4c82-97de-8797c65abeb2",
       "authority": "Danish Maritime Authority",
@@ -28,7 +556,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c0d2e79b-8df8-47c7-bfac-695c89d25ed5",
@@ -71,7 +599,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0858badd-fead-4ace-93ea-ca274b2a6346",
@@ -114,7 +642,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7099fa82-3e10-4319-bac2-b69c44332a97",
@@ -145,7 +673,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-8a79042a-b13c-4a10-8611-048346db75d8",
@@ -176,7 +704,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-1ce7cb14-1bfe-4cec-8100-9d76c7f3bc33",
@@ -203,7 +731,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-1960e117-4b65-4285-bbe6-a20c7b94435a",
@@ -230,7 +758,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7fab2304-4a15-4afa-8045-a7357fde7650",
@@ -257,7 +785,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e95fd74b-ebbc-4474-bb00-ff643d6edb72",
@@ -288,7 +816,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-f6f40ab1-d7ff-41b7-aa7c-866334d93c06",
@@ -367,7 +895,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-50b58072-89d9-45da-b476-32b66b1ab5dd",
@@ -410,7 +938,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b65ecf7a-1db4-4101-b7ca-77d0910247ba",
@@ -449,7 +977,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-85845ee4-7851-49e5-a028-a9e9e524a1a8",
@@ -492,7 +1020,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-84608821-aedb-44b9-9e29-b74f3e3c7f1e",
@@ -523,7 +1051,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b02d0155-6d31-4e22-9ec0-6e965426b4ea",
@@ -570,7 +1098,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7a6ad979-6e2e-49d0-9838-71f04654b86e",
@@ -597,7 +1125,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-dd4a3980-6a08-4562-b181-0dc5c7c9b053",
@@ -640,7 +1168,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-944da325-6ff0-4f0d-b708-e05119430c49",
@@ -683,7 +1211,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5bfbb237-4dee-4ade-ac17-310585bd62be",
@@ -710,7 +1238,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-55c17ef6-84bd-4bad-904f-3676b8c325e8",
@@ -741,7 +1269,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-89498f87-d20f-4a9c-b63d-d4c314eec400",
@@ -788,7 +1316,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-81733010-12e0-4bd2-abf6-ef7d6b0ba06c",
@@ -815,7 +1343,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0c9d9562-3b58-4ad8-bc41-c27132268e61",
@@ -870,7 +1398,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b7955d14-58f1-4266-8542-2a70f9f67cdc",
@@ -905,7 +1433,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5f63d565-db2f-462c-b543-c4c235e5a7b1",
@@ -948,7 +1476,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-6d83e23a-925a-4ff5-82ea-8a80f354dec4",
@@ -975,7 +1503,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b39e2312-2428-4dfd-ace1-f0e1f1bf3044",
@@ -997,7 +1525,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-8f047487-d2b6-4b80-b91f-687a4e1f407a",
@@ -1024,7 +1552,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0ff53591-b21d-4589-ba78-401adc7cdb33",
@@ -1051,7 +1579,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5eb3ad9f-f9bd-479f-b992-703ca0210778",
@@ -1073,7 +1601,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-fe8b80eb-bb66-47d1-8704-7202e899953a",
@@ -1100,7 +1628,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2251f39c-73bb-428f-ae9a-3566c06524ef",
@@ -1127,7 +1655,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-03693633-bf43-4997-8ddc-cfd220e75091",
@@ -1170,7 +1698,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e75f311e-c0af-44d9-ac52-1c02f3796de3",
@@ -1201,7 +1729,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-4fe7b280-f9ba-49b0-bf75-ce011e184605",
@@ -1232,7 +1760,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-da938b50-6be5-4700-90f3-a312eeabfba4",
@@ -1287,7 +1815,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-767e131f-1eef-4cbd-9fc4-d1d2faf495c2",
@@ -1314,7 +1842,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5c55915d-a62d-40cb-9d67-7b907abea13b",
@@ -1357,7 +1885,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-04049c46-70c6-40f9-9de2-8d420119c820",
@@ -1388,7 +1916,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-fd862cdf-017a-4a2c-8a16-1d9fddbc544b",
@@ -1415,7 +1943,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7f548887-5cd8-48d5-b92b-bc966216de0a",
@@ -1446,7 +1974,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a312fb95-c94e-46ce-86ac-4fc6911fdcb1",
@@ -1521,7 +2049,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-687ae526-e5c8-4f50-8244-005db72c179a",
@@ -1548,7 +2076,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a1e808a0-dbdd-4bd0-8b99-b032068bbdef",
@@ -1595,7 +2123,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2c0f5392-7192-4e52-ba28-7f3e5b0bf68b",
@@ -1638,117 +2166,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-59608b02-4362-471d-94ff-684f1e792ff7",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-59608b02-4362-471d-94ff-684f1e792ff7",
-      "warningNumber": "NM-1154-26 (P)",
-      "status": "active",
-      "publishedAt": "2026-11-18T11:22:02.000Z",
-      "updatedAt": "2026-11-18T11:22:02.000Z",
-      "titleIs": "NM-1154-26 (P) · Denmark. Kattegat. Søby Rev E. Stone Reef to be established.",
-      "titleEn": "NM-1154-26 (P) · Denmark. Kattegat. Søby Rev E. Stone Reef to be established.",
-      "bodyIs": "Søby Rev E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4).\n1)\n55° 53.104'N - 010° 15.558'E\n2)\n55° 53.104'N - 010° 15.764'E\n3)\n55° 53.707'N - 010° 15.764'E\n4)\n55° 53.707'N - 010° 15.558'E\nDepths down to 1m can be expected in the area.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
-      "bodyEn": "Søby Rev E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4).\n1)\n55° 53.104'N - 010° 15.558'E\n2)\n55° 53.104'N - 010° 15.764'E\n3)\n55° 53.707'N - 010° 15.764'E\n4)\n55° 53.707'N - 010° 15.558'E\nDepths down to 1m can be expected in the area.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 55.88506666666667,
-            "longitude": 10.2593
-          },
-          {
-            "latitude": 55.88506666666667,
-            "longitude": 10.262733333333333
-          },
-          {
-            "latitude": 55.89511666666667,
-            "longitude": 10.262733333333333
-          },
-          {
-            "latitude": 55.89511666666667,
-            "longitude": 10.2593
-          },
-          {
-            "latitude": 55.88506666666667,
-            "longitude": 10.2593
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-7e1c4e3d-6278-4dde-ad95-836a5f4b614c",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-7e1c4e3d-6278-4dde-ad95-836a5f4b614c",
-      "warningNumber": "NM-1153-26 (P)",
-      "status": "active",
-      "publishedAt": "2026-11-18T11:20:24.000Z",
-      "updatedAt": "2026-11-18T11:20:24.000Z",
-      "titleIs": "NM-1153-26 (P) · Denmark. Kattegat. Hov Røn E. Stone Reef to be established.",
-      "titleEn": "NM-1153-26 (P) · Denmark. Kattegat. Hov Røn E. Stone Reef to be established.",
-      "bodyIs": "Hov Røn E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\n10)\n55° 54.105'N - 010° 18.013'E\nDepths down to 1m can be expected in the area. The area will be marked with yellow spar with cross topmark.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
-      "bodyEn": "Hov Røn E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\n10)\n55° 54.105'N - 010° 18.013'E\nDepths down to 1m can be expected in the area. The area will be marked with yellow spar with cross topmark.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 55.91173333333333,
-            "longitude": 10.300216666666667
-          },
-          {
-            "latitude": 55.91173333333333,
-            "longitude": 10.30705
-          },
-          {
-            "latitude": 55.914366666666666,
-            "longitude": 10.30705
-          },
-          {
-            "latitude": 55.914366666666666,
-            "longitude": 10.309283333333333
-          },
-          {
-            "latitude": 55.91016666666667,
-            "longitude": 10.309283333333333
-          },
-          {
-            "latitude": 55.91016666666667,
-            "longitude": 10.302366666666666
-          },
-          {
-            "latitude": 55.9035,
-            "longitude": 10.302366666666666
-          },
-          {
-            "latitude": 55.9035,
-            "longitude": 10.311883333333334
-          },
-          {
-            "latitude": 55.90175,
-            "longitude": 10.311883333333334
-          },
-          {
-            "latitude": 55.90175,
-            "longitude": 10.300216666666667
-          },
-          {
-            "latitude": 55.91173333333333,
-            "longitude": 10.300216666666667
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-62fa8d37-e112-43f1-8387-ecf9ddfd3cd2",
@@ -1787,366 +2205,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-35d1d383-18bb-4459-961d-9c2525fcec0b",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-35d1d383-18bb-4459-961d-9c2525fcec0b",
-      "warningNumber": "NM-1149-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T08:25:47.000Z",
-      "updatedAt": "2026-11-18T08:25:47.000Z",
-      "titleIs": "NM-1149-26 · Denmark. The Little Belt. Vejle Fjord. Cable works completed.",
-      "titleEn": "NM-1149-26 · Denmark. The Little Belt. Vejle Fjord. Cable works completed.",
-      "bodyIs": "Vejle Fjord\nCable works completed\n1)\n55° 42.174'N - 009° 42.274'E\n2)\n55° 42.199'N - 009° 42.559'E\n3)\n55° 39.857'N - 009° 43.184'E\n4)\n55° 39.929'N - 009° 42.844'E\nSource: JD-Contractor A/S 16 November 2026\nCharts: 157, 114, 103",
-      "bodyEn": "Vejle Fjord\nCable works completed\n1)\n55° 42.174'N - 009° 42.274'E\n2)\n55° 42.199'N - 009° 42.559'E\n3)\n55° 39.857'N - 009° 43.184'E\n4)\n55° 39.929'N - 009° 42.844'E\nSource: JD-Contractor A/S 16 November 2026\nCharts: 157, 114, 103",
-      "category": "cable-or-pipeline",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 55.7029,
-            "longitude": 9.704566666666667
-          },
-          {
-            "latitude": 55.703316666666666,
-            "longitude": 9.709316666666666
-          },
-          {
-            "latitude": 55.66428333333333,
-            "longitude": 9.719733333333334
-          },
-          {
-            "latitude": 55.665483333333334,
-            "longitude": 9.714066666666668
-          },
-          {
-            "latitude": 55.7029,
-            "longitude": 9.704566666666667
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-8550c809-4234-4e07-8e7e-c9c511a1e367",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-8550c809-4234-4e07-8e7e-c9c511a1e367",
-      "warningNumber": "NM-1148-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T08:24:23.000Z",
-      "updatedAt": "2026-11-18T08:24:23.000Z",
-      "titleIs": "NM-1148-26 · Denmark. Kattegat. Paludans Flak N. Buoyage on station.",
-      "titleEn": "NM-1148-26 · Denmark. Kattegat. Paludans Flak N. Buoyage on station.",
-      "bodyIs": "Paludans Flak N\nBuoyage on station\n55° 44.342'N - 010° 33.970'E, North cardinal pillar buoy, Q.\nSource: Wind Estate A/S 17 November 2026\nCharts: 141, 114, 112",
-      "bodyEn": "Paludans Flak N\nBuoyage on station\n55° 44.342'N - 010° 33.970'E, North cardinal pillar buoy, Q.\nSource: Wind Estate A/S 17 November 2026\nCharts: 141, 114, 112",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 55.73903333333334,
-            "longitude": 10.566166666666666
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-e2900991-392e-42ba-9563-3d980336451d",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-e2900991-392e-42ba-9563-3d980336451d",
-      "warningNumber": "NM-1147-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T08:04:12.000Z",
-      "updatedAt": "2026-11-18T08:04:12.000Z",
-      "titleIs": "NM-1147-26 · Denmark. The Liim Fiord. Lovns Bredning. Virksund. Buoyage withdrawn.",
-      "titleEn": "NM-1147-26 · Denmark. The Liim Fiord. Lovns Bredning. Virksund. Buoyage withdrawn.",
-      "bodyIs": "Lovns Bredning. Virksund\nBuoyage withdrawn\n56° 36.552'N - 009° 17.740'E, green spar buoy with topmark.\nSource: BRS 13 November 2026\nCharts: 109",
-      "bodyEn": "Lovns Bredning. Virksund\nBuoyage withdrawn\n56° 36.552'N - 009° 17.740'E, green spar buoy with topmark.\nSource: BRS 13 November 2026\nCharts: 109",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 56.6092,
-            "longitude": 9.295666666666667
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-92ee4cec-b67d-450c-bd51-2a93bfb1de3f",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-92ee4cec-b67d-450c-bd51-2a93bfb1de3f",
-      "warningNumber": "NM-1146-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T08:02:32.000Z",
-      "updatedAt": "2026-11-18T08:02:33.000Z",
-      "titleIs": "NM-1146-26 · Denmark. Kattegat. Frederikshavn NE. AUV testing completed.",
-      "titleEn": "NM-1146-26 · Denmark. Kattegat. Frederikshavn NE. AUV testing completed.",
-      "bodyIs": "Frederikshavn NE\nAUV testing completed\n1)\n57° 46.260'N - 010° 43.140'E\n2)\n57° 47.880'N - 011° 01.980'E\n3)\n57° 30.420'N - 011° 19.260'E\n4)\n57° 24.300'N - 010° 39.900'E\n5)\n57° 34.500'N - 010° 27.840'E\n6)\n57° 46.260'N - 010° 43.140'E\nSource: CPH Global 17 November 2026\nCharts: 123, 101, 100, 92",
-      "bodyEn": "Frederikshavn NE\nAUV testing completed\n1)\n57° 46.260'N - 010° 43.140'E\n2)\n57° 47.880'N - 011° 01.980'E\n3)\n57° 30.420'N - 011° 19.260'E\n4)\n57° 24.300'N - 010° 39.900'E\n5)\n57° 34.500'N - 010° 27.840'E\n6)\n57° 46.260'N - 010° 43.140'E\nSource: CPH Global 17 November 2026\nCharts: 123, 101, 100, 92",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 57.771000000000015,
-            "longitude": 10.719
-          },
-          {
-            "latitude": 57.798,
-            "longitude": 11.033
-          },
-          {
-            "latitude": 57.507000000000005,
-            "longitude": 11.321
-          },
-          {
-            "latitude": 57.405,
-            "longitude": 10.665
-          },
-          {
-            "latitude": 57.57499999999999,
-            "longitude": 10.464
-          },
-          {
-            "latitude": 57.771000000000015,
-            "longitude": 10.719
-          },
-          {
-            "latitude": 57.771000000000015,
-            "longitude": 10.719
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-d8bf0d27-0b7c-4343-9ad8-1f11988d24ce",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-d8bf0d27-0b7c-4343-9ad8-1f11988d24ce",
-      "warningNumber": "NM-1145-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T05:43:10.000Z",
-      "updatedAt": "2026-11-18T05:43:10.000Z",
-      "titleIs": "NM-1145-26 · Denmark. Skagerrak. Hirtshals NW. Test of measuring equipment completed.",
-      "titleEn": "NM-1145-26 · Denmark. Skagerrak. Hirtshals NW. Test of measuring equipment completed.",
-      "bodyIs": "Hirtshals NW\nTest of measuring equipment completed\n1)\n57° 53.604'N - 009° 27.216'E\n2)\n57° 53.604'N - 009° 32.154'E\n3)\n57° 52.086'N - 009° 32.169'E\n4)\n57° 52.086'N - 009° 27.221'E\nSource: SDK Shipping A/S 16 November 2026\nCharts: 92",
-      "bodyEn": "Hirtshals NW\nTest of measuring equipment completed\n1)\n57° 53.604'N - 009° 27.216'E\n2)\n57° 53.604'N - 009° 32.154'E\n3)\n57° 52.086'N - 009° 32.169'E\n4)\n57° 52.086'N - 009° 27.221'E\nSource: SDK Shipping A/S 16 November 2026\nCharts: 92",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 57.893395,
-            "longitude": 9.453596666666666
-          },
-          {
-            "latitude": 57.893395,
-            "longitude": 9.5359
-          },
-          {
-            "latitude": 57.86810166666666,
-            "longitude": 9.536148333333333
-          },
-          {
-            "latitude": 57.86810166666666,
-            "longitude": 9.453681666666665
-          },
-          {
-            "latitude": 57.893395,
-            "longitude": 9.453596666666666
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-6e3ac6b4-ded7-4954-aca2-3168a100ee00",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-6e3ac6b4-ded7-4954-aca2-3168a100ee00",
-      "warningNumber": "NM-1143-26",
-      "status": "active",
-      "publishedAt": "2026-11-18T05:37:04.000Z",
-      "updatedAt": "2026-11-18T05:37:04.000Z",
-      "titleIs": "NM-1143-26 · Denmark. The Waters South of Zealand. Grønsund. Seasonally deployed racing mark to be deployed.",
-      "titleEn": "NM-1143-26 · Denmark. The Waters South of Zealand. Grønsund. Seasonally deployed racing mark to be deployed.",
-      "bodyIs": "Grønsund\nSeasonally deployed racing mark  to be deployed\nEvery year in the period 1 April - 15 October, a racing mark will be deployed as stated.\n54° 54.0'N - 012° 00.8'E, yellow spar buoy with flag topmark.\nSource: Sejl- og Motorbådsklubben Grønsund 17 November 2026\nCharts: 162, 198, 104",
-      "bodyEn": "Grønsund\nSeasonally deployed racing mark  to be deployed\nEvery year in the period 1 April - 15 October, a racing mark will be deployed as stated.\n54° 54.0'N - 012° 00.8'E, yellow spar buoy with flag topmark.\nSource: Sejl- og Motorbådsklubben Grønsund 17 November 2026\nCharts: 162, 198, 104",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 54.9,
-            "longitude": 12.013333333333334
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-cfdf45a0-6230-4803-90ec-db6354d73bcd",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-cfdf45a0-6230-4803-90ec-db6354d73bcd",
-      "warningNumber": "NM-1142-26",
-      "status": "active",
-      "publishedAt": "2026-11-17T09:18:24.000Z",
-      "updatedAt": "2026-11-17T09:18:24.000Z",
-      "titleIs": "NM-1142-26 · Denmark. The Sound. Københavns Havn. Tuborg Syd. Construction Works completed. Prohibited area cancelled. Buoyage withdrawn.",
-      "titleEn": "NM-1142-26 · Denmark. The Sound. Københavns Havn. Tuborg Syd. Construction Works completed. Prohibited area cancelled. Buoyage withdrawn.",
-      "bodyIs": "Københavns Havn. Tuborg Syd\nConstruction Works completed. Prohibited area cancelled. Buoyage withdrawn.\n1)\n55° 43.410'N - 012° 35.210'E\nyellow spar buoy with cross topmark\n2)\n55° 43.360'N - 012° 35.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.310'N - 012° 35.050'E\nyellow spar buoy with cross topmark\nSource: CG Jensen A/S 16 November 2026\nCharts: 134, 133, 132, 131, 104, 102",
-      "bodyEn": "Københavns Havn. Tuborg Syd\nConstruction Works completed. Prohibited area cancelled. Buoyage withdrawn.\n1)\n55° 43.410'N - 012° 35.210'E\nyellow spar buoy with cross topmark\n2)\n55° 43.360'N - 012° 35.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.310'N - 012° 35.050'E\nyellow spar buoy with cross topmark\nSource: CG Jensen A/S 16 November 2026\nCharts: 134, 133, 132, 131, 104, 102",
-      "category": "works",
-      "geometry": {
-        "type": "multi-point",
-        "coordinates": [
-          {
-            "latitude": 55.7235,
-            "longitude": 12.586833333333333
-          },
-          {
-            "latitude": 55.72266666666667,
-            "longitude": 12.586500000000001
-          },
-          {
-            "latitude": 55.721833333333336,
-            "longitude": 12.584166666666665
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-df7eb7f1-4adf-4002-8bc7-129c16e46b2f",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-df7eb7f1-4adf-4002-8bc7-129c16e46b2f",
-      "warningNumber": "NM-1141-26",
-      "status": "active",
-      "publishedAt": "2026-11-17T09:11:06.000Z",
-      "updatedAt": "2026-11-17T09:11:06.000Z",
-      "titleIs": "NM-1141-26 · Denmark. The Baltic Sea. Rønne. Vesthavnen. Construction works completed.",
-      "titleEn": "NM-1141-26 · Denmark. The Baltic Sea. Rønne. Vesthavnen. Construction works completed.",
-      "bodyIs": "Rønne. Vesthavnen.\nConstruction works completed\n1)\n55° 05.887'N - 014° 41.396'E\n2)\n55° 05.981'N - 014° 41.384'E\n3)\n55° 05.977'N - 014° 41.280'E\n4)\n55° 05.833'N - 014° 41.239'E\nSource: Depenbrock Scandinavia 16 November 2026\nCharts: 189, 188",
-      "bodyEn": "Rønne. Vesthavnen.\nConstruction works completed\n1)\n55° 05.887'N - 014° 41.396'E\n2)\n55° 05.981'N - 014° 41.384'E\n3)\n55° 05.977'N - 014° 41.280'E\n4)\n55° 05.833'N - 014° 41.239'E\nSource: Depenbrock Scandinavia 16 November 2026\nCharts: 189, 188",
-      "category": "works",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 55.09811666666667,
-            "longitude": 14.689933333333334
-          },
-          {
-            "latitude": 55.09968333333333,
-            "longitude": 14.689733333333333
-          },
-          {
-            "latitude": 55.09961666666667,
-            "longitude": 14.688
-          },
-          {
-            "latitude": 55.09721666666667,
-            "longitude": 14.687316666666666
-          },
-          {
-            "latitude": 55.09811666666667,
-            "longitude": 14.689933333333334
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-f541fdd5-dab6-46af-ad49-e35ad3f9c942",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-f541fdd5-dab6-46af-ad49-e35ad3f9c942",
-      "warningNumber": "NM-1139-26",
-      "status": "active",
-      "publishedAt": "2026-11-13T12:26:44.000Z",
-      "updatedAt": "2026-11-13T12:26:45.000Z",
-      "titleIs": "NM-1139-26 · Denmark. Kattegat. Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro. Construction works completed.",
-      "titleEn": "NM-1139-26 · Denmark. Kattegat. Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro. Construction works completed.",
-      "bodyIs": "Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro\nConstruction works completed\nThe passage span of Kronprins Frederiks Bro is open for passage. The buoyage in positions 1) - 10) has been withdrawn.\n1)\n55° 50.597'N - 012° 02.367'E\nyellow spar buoy with cross topmark\n2)\n55° 50.605'N - 012° 02.396'E\nyellow spar buoy with cross topmark\n3)\n55° 50.614'N - 012° 02.432'E\nyellow spar buoy with cross topmark\n4)\n55° 50.579'N - 012° 02.383'E\nyellow spar buoy with cross topmark\n5)\n55° 50.586'N - 012° 02.411'E\nyellow spar buoy with cross topmark\n6)\n55° 50.597'N - 012° 02.447'E\nyellow spar buoy with cross topmark\n7)\n55° 50.614'N - 012° 02.457'E\ngreen spar buoy with cross topmark\n8)\n55° 50.621'N - 012° 02.480'E\nred spar buoy with topmark\n9)\n55° 50.608'N - 012° 02.462'E\ngreen spar buoy with topmark\n10)\n55° 50.614'N - 012° 02.487'E\nred spar buoy with topmark\nSource: Kronprins Frederiks Bro 13 November 2026\nCharts: 118, 117, 102, 100",
-      "bodyEn": "Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro\nConstruction works completed\nThe passage span of Kronprins Frederiks Bro is open for passage. The buoyage in positions 1) - 10) has been withdrawn.\n1)\n55° 50.597'N - 012° 02.367'E\nyellow spar buoy with cross topmark\n2)\n55° 50.605'N - 012° 02.396'E\nyellow spar buoy with cross topmark\n3)\n55° 50.614'N - 012° 02.432'E\nyellow spar buoy with cross topmark\n4)\n55° 50.579'N - 012° 02.383'E\nyellow spar buoy with cross topmark\n5)\n55° 50.586'N - 012° 02.411'E\nyellow spar buoy with cross topmark\n6)\n55° 50.597'N - 012° 02.447'E\nyellow spar buoy with cross topmark\n7)\n55° 50.614'N - 012° 02.457'E\ngreen spar buoy with cross topmark\n8)\n55° 50.621'N - 012° 02.480'E\nred spar buoy with topmark\n9)\n55° 50.608'N - 012° 02.462'E\ngreen spar buoy with topmark\n10)\n55° 50.614'N - 012° 02.487'E\nred spar buoy with topmark\nSource: Kronprins Frederiks Bro 13 November 2026\nCharts: 118, 117, 102, 100",
-      "category": "works",
-      "geometry": {
-        "type": "multi-point",
-        "coordinates": [
-          {
-            "latitude": 55.84328333333332,
-            "longitude": 12.03945
-          },
-          {
-            "latitude": 55.843416666666656,
-            "longitude": 12.039933333333332
-          },
-          {
-            "latitude": 55.843566666666675,
-            "longitude": 12.040533333333332
-          },
-          {
-            "latitude": 55.84298333333331,
-            "longitude": 12.039716666666667
-          },
-          {
-            "latitude": 55.84309999999999,
-            "longitude": 12.040183333333333
-          },
-          {
-            "latitude": 55.84328333333332,
-            "longitude": 12.040783333333334
-          },
-          {
-            "latitude": 55.843566666666675,
-            "longitude": 12.040949999999999
-          },
-          {
-            "latitude": 55.8436833333333,
-            "longitude": 12.041333333333334
-          },
-          {
-            "latitude": 55.84346666666667,
-            "longitude": 12.041033333333333
-          },
-          {
-            "latitude": 55.843566666666675,
-            "longitude": 12.04145
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-1dea5f53-0d9e-4552-9b2c-3d83094c938d",
@@ -2185,7 +2244,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c43ab038-6219-4bff-93c4-d2afe12919a6",
@@ -2228,34 +2287,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-8ddbf7d3-7618-417e-9652-05820623f854",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-8ddbf7d3-7618-417e-9652-05820623f854",
-      "warningNumber": "NM-1133-26",
-      "status": "active",
-      "publishedAt": "2026-11-13T08:46:46.000Z",
-      "updatedAt": "2026-11-13T08:46:46.000Z",
-      "titleIs": "NM-1133-26 · Denmark. The Waters South of Zealand. Guldborg Sund. Kong Frederik IX's Bro. Bridge leaf open.",
-      "titleEn": "NM-1133-26 · Denmark. The Waters South of Zealand. Guldborg Sund. Kong Frederik IX's Bro. Bridge leaf open.",
-      "bodyIs": "Guldborg Sund. Kong Frederik IX's Bro\nBridge leaf open\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nSource: MT Højgaard Danmark A/S 13 November 2026\nCharts: 163, 197, 160",
-      "bodyEn": "Guldborg Sund. Kong Frederik IX's Bro\nBridge leaf open\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nSource: MT Højgaard Danmark A/S 13 November 2026\nCharts: 163, 197, 160",
-      "category": "other",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 54.75885,
-            "longitude": 11.8662
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-f533a825-7d7b-4ad6-9cea-a19dff866165",
@@ -2286,62 +2318,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-1c550e06-1f26-4da3-8d1b-d8398cc4b07a",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-1c550e06-1f26-4da3-8d1b-d8398cc4b07a",
-      "warningNumber": "NM-1131-26 (T)",
-      "status": "active",
-      "publishedAt": "2026-11-12T11:54:01.000Z",
-      "updatedAt": "2026-12-07T13:52:05.000Z",
-      "titleIs": "NM-1131-26 (T) · Denmark. The North Sea. Horns Rev. Seabed surveys.",
-      "titleEn": "NM-1131-26 (T) · Denmark. The North Sea. Horns Rev. Seabed surveys.",
-      "bodyIs": "Horns Rev\nSeabed surveys\nUntil endning November 2026, seabed surveys are being carried out in an area bounded by a line through positions 1) - 7).\n1)\n55° 44.525'N - 007° 32.042'E\n2)\n55° 45.063'N - 007° 42.568'E\n3)\n55° 43.227'N - 007° 42.472'E\n4)\n55° 41.997'N - 007° 45.370'E\n5)\n55° 41.098'N - 007° 48.373'E\n6)\n55° 37.644'N - 007° 41.405'E\n7)\n55° 40.456'N - 007° 33.877'E\nThe surveys are being carried out from the USVs (Unmanned Surface Vessel) »X23« (MMIM8) and »X26« (MOQM9), which can both be contacted on VHF channel 16.\nDuring transit to the survey area, the USVs are towed and escorted by the vessel »FIRMUS« (OYJX2), which can be contacted on VHF channel 16.\nThe USVs are, at times, towing equipment.\nMariners are requested to pass with caution.\nSource: XOCEAN 11 November 2026\nCharts: 61, 94, 93",
-      "bodyEn": "Horns Rev\nSeabed surveys\nUntil endning November 2026, seabed surveys are being carried out in an area bounded by a line through positions 1) - 7).\n1)\n55° 44.525'N - 007° 32.042'E\n2)\n55° 45.063'N - 007° 42.568'E\n3)\n55° 43.227'N - 007° 42.472'E\n4)\n55° 41.997'N - 007° 45.370'E\n5)\n55° 41.098'N - 007° 48.373'E\n6)\n55° 37.644'N - 007° 41.405'E\n7)\n55° 40.456'N - 007° 33.877'E\nThe surveys are being carried out from the USVs (Unmanned Surface Vessel) »X23« (MMIM8) and »X26« (MOQM9), which can both be contacted on VHF channel 16.\nDuring transit to the survey area, the USVs are towed and escorted by the vessel »FIRMUS« (OYJX2), which can be contacted on VHF channel 16.\nThe USVs are, at times, towing equipment.\nMariners are requested to pass with caution.\nSource: XOCEAN 11 November 2026\nCharts: 61, 94, 93",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 55.74208333333334,
-            "longitude": 7.534033333333333
-          },
-          {
-            "latitude": 55.75104999999999,
-            "longitude": 7.709466666666667
-          },
-          {
-            "latitude": 55.72045,
-            "longitude": 7.707866666666667
-          },
-          {
-            "latitude": 55.69995,
-            "longitude": 7.756166666666667
-          },
-          {
-            "latitude": 55.68496666666667,
-            "longitude": 7.806216666666666
-          },
-          {
-            "latitude": 55.627399999999994,
-            "longitude": 7.690083333333334
-          },
-          {
-            "latitude": 55.674266666666654,
-            "longitude": 7.564616666666667
-          },
-          {
-            "latitude": 55.74208333333334,
-            "longitude": 7.534033333333333
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-58e66025-b377-4a1c-872c-7d3bd59a453b",
@@ -2368,7 +2345,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-4261a410-e14f-4cfb-8b03-a8112409e230",
@@ -2411,7 +2388,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-de08c235-94b2-49ae-9f64-eff5b405fffa",
@@ -2438,7 +2415,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-97a2690e-dab1-482f-8365-af19de8cd4b4",
@@ -2465,7 +2442,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-63aa57cd-66f5-439e-9687-1428a036d812",
@@ -2496,7 +2473,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-77b72492-8f5c-4bd3-acea-f8f64cb57abe",
@@ -2535,7 +2512,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a8306d6c-3997-4dee-a952-66c50199bdaa",
@@ -2566,66 +2543,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-24f58a2e-3518-4d56-ad91-96514883223d",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-24f58a2e-3518-4d56-ad91-96514883223d",
-      "warningNumber": "NM-1111-26 (T)",
-      "status": "active",
-      "publishedAt": "2026-11-06T12:46:49.000Z",
-      "updatedAt": "2026-12-07T13:47:07.000Z",
-      "titleIs": "NM-1111-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
-      "titleEn": "NM-1111-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
-      "bodyIs": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 49 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 2 November 2026\nCharts: 131, 102",
-      "bodyEn": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 49 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 2 November 2026\nCharts: 131, 102",
-      "category": "cable-or-pipeline",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 56.0922195,
-            "longitude": 12.485202999999998
-          },
-          {
-            "latitude": 56.09646380000001,
-            "longitude": 12.486678333333336
-          },
-          {
-            "latitude": 56.09769840000001,
-            "longitude": 12.488783833333333
-          },
-          {
-            "latitude": 56.11608018333337,
-            "longitude": 12.538317666666666
-          },
-          {
-            "latitude": 56.11402718333335,
-            "longitude": 12.542512666666667
-          },
-          {
-            "latitude": 56.09388118333334,
-            "longitude": 12.496875833333334
-          },
-          {
-            "latitude": 56.09145938333336,
-            "longitude": 12.494621166666668
-          },
-          {
-            "latitude": 56.091400300000004,
-            "longitude": 12.489282166666667
-          },
-          {
-            "latitude": 56.0922195,
-            "longitude": 12.485202999999998
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5ded4dcc-d824-443e-899b-7907649e8b80",
@@ -2664,7 +2582,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2e2fcad4-79ff-457c-b00d-27cda83b5af4",
@@ -2711,7 +2629,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-61bceea8-624f-4fb6-8657-9c9957177805",
@@ -2754,7 +2672,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-4b96ffe0-6bb3-40e6-be00-b8211bad94e8",
@@ -2797,7 +2715,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a4ad514b-dde6-4880-b44e-afc8ee372e8a",
@@ -2828,7 +2746,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7cd42a05-d4d1-4f51-a59c-f031c1e93d98",
@@ -2863,7 +2781,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-3a70a920-0fc3-4750-81ac-1247efde590f",
@@ -2906,7 +2824,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-698861f5-1620-4ec8-a715-abb4ebd9fdb4",
@@ -2933,7 +2851,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-16f2d80e-7c3c-47f4-b85f-154a50ae43e3",
@@ -2960,7 +2878,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5556b582-3cdf-4c00-9f8e-6122f7540184",
@@ -3003,7 +2921,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2f2625ca-f6c4-4ee8-85d9-36a115e45939",
@@ -3046,7 +2964,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9a8f4dd3-3991-42d0-80d7-e4fd0cd83325",
@@ -3077,7 +2995,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-af12c0a1-3eea-4206-aa87-4b9f3c3b14d8",
@@ -3108,7 +3026,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0790ace1-717f-4924-a89f-fd60cc49a5fa",
@@ -3135,7 +3053,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0eb7c552-2101-4cc8-a8b3-c45e50f941dc",
@@ -3162,7 +3080,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9d91b7d6-47b7-4383-9117-ef6019008585",
@@ -3189,7 +3107,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-fd5a16a8-0883-4a9b-a5e2-f52813e2da38",
@@ -3232,7 +3150,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2235db7e-8453-44c7-89bc-d3ad1063d744",
@@ -3259,7 +3177,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-44922cb9-0c24-444c-8ff0-957e3c845272",
@@ -3302,7 +3220,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-6f8811fd-5f9e-49a6-b8ee-b04f99a96515",
@@ -3345,7 +3263,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-3e1fb6d4-6dac-4620-999e-d54f221a646c",
@@ -3376,7 +3294,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-bab1699a-b9b2-41ca-999e-bcb2b5f9b174",
@@ -3403,117 +3321,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-426cdb25-facf-49dc-aa09-fba761015f78",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-426cdb25-facf-49dc-aa09-fba761015f78",
-      "warningNumber": "NM-920-26 (T)",
-      "status": "active",
-      "publishedAt": "2026-09-28T08:51:18.000Z",
-      "updatedAt": "2026-12-07T11:10:02.000Z",
-      "titleIs": "NM-920-26 (T) · Denmark. The North Sea. Siri Felt S. Seabed survey.",
-      "titleEn": "NM-920-26 (T) · Denmark. The North Sea. Siri Felt S. Seabed survey.",
-      "bodyIs": "Siri Felt S\nSeabed survey\nUntil 30 November 2026 , seabead surveys are being carried out in an area bounded by a line through positions 1) - 9).\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nThe surveys are being carried out from the vessel » OCEAN OBSERVER « (GHXX), which can be contacted on VHF channel 16.\nMariners are rquested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
-      "bodyEn": "Siri Felt S\nSeabed survey\nUntil 30 November 2026 , seabead surveys are being carried out in an area bounded by a line through positions 1) - 9).\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nThe surveys are being carried out from the vessel » OCEAN OBSERVER « (GHXX), which can be contacted on VHF channel 16.\nMariners are rquested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 56.38472166666668,
-            "longitude": 4.7778333333333345
-          },
-          {
-            "latitude": 56.3903333333333,
-            "longitude": 4.8097216666666665
-          },
-          {
-            "latitude": 56.40994499999999,
-            "longitude": 5.122945
-          },
-          {
-            "latitude": 56.397999999999996,
-            "longitude": 5.219916666666666
-          },
-          {
-            "latitude": 56.39358333333334,
-            "longitude": 5.244833333333333
-          },
-          {
-            "latitude": 56.37291666666667,
-            "longitude": 5.233721666666667
-          },
-          {
-            "latitude": 56.36713833333337,
-            "longitude": 4.7995
-          },
-          {
-            "latitude": 56.37566666666666,
-            "longitude": 4.781278333333332
-          },
-          {
-            "latitude": 56.38472166666668,
-            "longitude": 4.7778333333333345
-          },
-          {
-            "latitude": 56.38472166666668,
-            "longitude": 4.7778333333333345
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-48e20222-9452-4358-bae3-c40707491f94",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-48e20222-9452-4358-bae3-c40707491f94",
-      "warningNumber": "NM-919-26 (T)",
-      "status": "active",
-      "publishedAt": "2026-09-28T08:47:57.000Z",
-      "updatedAt": "2026-12-07T11:06:46.000Z",
-      "titleIs": "NM-919-26 (T) · Denmark. The North Sea. Jyske Rev W. Seabed survey.",
-      "titleEn": "NM-919-26 (T) · Denmark. The North Sea. Jyske Rev W. Seabed survey.",
-      "bodyIs": "Jyske Rev W\nSeabed survey\nUntil 30 November 2026 , seabed surveys will be carried out in an area bounded by a line through positions 1) - 5).\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nThe work will be carried out by the vessel » OCEAN OBSERVER « (GHXX), that can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
-      "bodyEn": "Jyske Rev W\nSeabed survey\nUntil 30 November 2026 , seabed surveys will be carried out in an area bounded by a line through positions 1) - 5).\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nThe work will be carried out by the vessel » OCEAN OBSERVER « (GHXX), that can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
-      "category": "other",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 56.830250000000035,
-            "longitude": 7.120916666666666
-          },
-          {
-            "latitude": 56.79620000000003,
-            "longitude": 7.117166666666668
-          },
-          {
-            "latitude": 56.798249999999996,
-            "longitude": 7.055116666666667
-          },
-          {
-            "latitude": 56.832300000000004,
-            "longitude": 7.058800000000001
-          },
-          {
-            "latitude": 56.830250000000035,
-            "longitude": 7.120916666666666
-          },
-          {
-            "latitude": 56.830250000000035,
-            "longitude": 7.120916666666666
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7284048f-9f09-4e54-8d5c-6a9bdabef0f7",
@@ -3556,7 +3364,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-64d3791c-c7be-4f60-9a76-bd55059bfdda",
@@ -3587,7 +3395,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a93cd7fe-e125-4628-b2d8-a9d08168165a",
@@ -3614,7 +3422,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-587b884f-916e-4095-9a6b-ae63e25be083",
@@ -3657,7 +3465,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-35a8cfb3-f139-4daf-99ad-43e9a88a7560",
@@ -3684,7 +3492,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-07fa1b05-a602-4f55-9b77-944021a70543",
@@ -3739,7 +3547,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-02315c82-6795-488a-819e-e40816d20989",
@@ -3770,7 +3578,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-1e0f6216-06d5-4f06-b09a-0bf86bf9a151",
@@ -3825,7 +3633,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9c927f28-ca5a-4110-b9f9-7f1ce81f5554",
@@ -3934,7 +3742,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a9d802a3-b17f-4b74-8390-fa0c252c6058",
@@ -3969,7 +3777,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b807977e-af80-4982-9647-b42329109203",
@@ -4024,7 +3832,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-55ba65b1-899e-47a7-b42d-6ca494f90849",
@@ -4133,7 +3941,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c58ebd93-f6d0-483b-b06c-74dc8e03b204",
@@ -4258,7 +4066,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-794d4136-7567-4225-8256-d9a63a26be71",
@@ -4301,46 +4109,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
-    },
-    {
-      "id": "dk-authority-dk-4261133a-02d5-4140-800c-1b29fd2571ba",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "ntm-dma-dk-4261133a-02d5-4140-800c-1b29fd2571ba",
-      "warningNumber": "NM-705-26 (T)",
-      "status": "active",
-      "publishedAt": "2026-07-29T07:14:33.000Z",
-      "updatedAt": "2026-11-09T11:45:14.000Z",
-      "titleIs": "NM-705-26 (T) · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage temporarily unlit. Buoyage lit.",
-      "titleEn": "NM-705-26 (T) · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage temporarily unlit. Buoyage lit.",
-      "bodyIs": "Vejle Fjord. Træskohage W\nBuoyage temporarily unlit. Buoyage lit.\nUntil further notice , the buoyage in positions 1) and 2) is unlit, and the buoyage in positions 3) and 4) is lit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: Vejle Fjordhave 15 July 2026\nCharts: 157, 114, 103",
-      "bodyEn": "Vejle Fjord. Træskohage W\nBuoyage temporarily unlit. Buoyage lit.\nUntil further notice , the buoyage in positions 1) and 2) is unlit, and the buoyage in positions 3) and 4) is lit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: Vejle Fjordhave 15 July 2026\nCharts: 157, 114, 103",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "multi-point",
-        "coordinates": [
-          {
-            "latitude": 55.68671666666667,
-            "longitude": 9.727283333333334
-          },
-          {
-            "latitude": 55.685766666666666,
-            "longitude": 9.729533333333332
-          },
-          {
-            "latitude": 55.68485,
-            "longitude": 9.728466666666666
-          },
-          {
-            "latitude": 55.6859,
-            "longitude": 9.72625
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-f328ac6e-ce7d-4b9b-8628-4d2614e87912",
@@ -4367,7 +4136,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-545adb47-d8b3-4bea-a812-9e58013e1210",
@@ -4394,7 +4163,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7ecf2f55-37bd-41bf-a5bd-96d222d9b453",
@@ -4421,7 +4190,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2643bbd4-9e05-4b03-a162-2384d127e359",
@@ -4504,7 +4273,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-418d3e62-5670-43cc-84fe-9fe22e30fd26",
@@ -4613,7 +4382,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e8ecfc82-6688-4bdb-a8f6-07554457d561",
@@ -4730,7 +4499,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-545608f4-d01d-4719-bd14-0691df59cdd1",
@@ -4773,7 +4542,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-bb447d84-ae4b-443a-bd22-cc9370f0b12a",
@@ -4816,7 +4585,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-783c7053-f44e-414f-acb1-8589d1319a58",
@@ -4847,7 +4616,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-258bb8ae-6fce-4590-9c16-73b81168ec7e",
@@ -4886,7 +4655,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-21058062-c3c7-4cf0-b20e-cb58bdbcd35f",
@@ -4929,7 +4698,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-d2447046-916d-45a1-ae42-52a9f6d4fdbe",
@@ -4956,7 +4725,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c9d80606-0c29-4871-9359-f6d32b414fb0",
@@ -5097,7 +4866,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-239c39e4-42a9-4f70-b412-c1ff0e22809c",
@@ -5144,7 +4913,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-43ada6e8-fecd-4ae3-9480-8c74a8ad5d47",
@@ -5171,7 +4940,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-ffc1a262-4214-45a7-a892-17d3bfc76888",
@@ -5198,7 +4967,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-ebc78692-6ddf-4900-a097-aa7231519311",
@@ -5225,7 +4994,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-dcc485cd-3d2f-4e35-b0e4-bfa2280baca8",
@@ -5256,7 +5025,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-f17d1419-00f5-449c-9208-2132825e4fa2",
@@ -5485,7 +5254,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c59b4500-9f33-4cf8-b66d-d7782f5b7948",
@@ -5520,7 +5289,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-5253a2ef-6d3b-4fa5-a4e9-1e04684e5358",
@@ -5547,7 +5316,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9cc4dc7e-ed97-4f50-ade0-452d0a9150c8",
@@ -5578,7 +5347,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-8a96f247-04fe-4e1c-b685-eecd77c35ef5",
@@ -5621,7 +5390,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-89567aa5-88f2-4439-a198-8d19e3b37176",
@@ -5648,7 +5417,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e0b0e4e8-cefa-42fc-ad7f-532d3a43e7ec",
@@ -5691,7 +5460,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-60d851a3-46f5-4d18-89d1-00617bfce62c",
@@ -5718,7 +5487,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-ecad107e-d300-4fd4-9509-7af58a6f3573",
@@ -5773,7 +5542,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7415b2b3-b856-4116-8267-62f0371399f9",
@@ -5816,7 +5585,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a23cf33a-db67-4579-9c6e-66e1b99cf527",
@@ -5867,7 +5636,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-b6da608b-ac00-4b8a-b6f0-ca3a86b7f7bd",
@@ -5910,7 +5679,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-877a18bb-36bd-4c4a-ad6b-11ef3c9cbae1",
@@ -5937,7 +5706,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-2bfd867c-1d7e-4d34-866b-9ae707e9ad98",
@@ -5968,7 +5737,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-4caf3fe4-2a4b-4a76-bdcd-3d67378ac138",
@@ -5995,7 +5764,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9feece26-394e-49a0-b90e-2bd65dbe00c8",
@@ -6022,7 +5791,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-18c62242-96b3-4692-9376-d19a2ef3dcb5",
@@ -6044,7 +5813,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-7242e03c-1279-4235-b418-6ac11cf6b027",
@@ -6087,7 +5856,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-9c52bfcd-4f65-443f-96b2-3c34fc92eea3",
@@ -6134,7 +5903,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-389d4653-c1ec-4616-9643-f38171287c58",
@@ -6173,7 +5942,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c3fc041b-65f8-4e78-9f50-2612e5a18594",
@@ -6216,7 +5985,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-1281acc3-8e40-4329-a3e6-c54fbe591d54",
@@ -6247,7 +6016,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-f05437b2-d15a-40bb-9dec-abaa2ad73181",
@@ -6302,7 +6071,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0bdf2c32-b2dc-4128-9cf0-ab6a30c3347a",
@@ -6333,7 +6102,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-c4581eb3-5dee-4644-ad66-69363bce6b94",
@@ -6360,7 +6129,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-96c8329e-9ae9-4bb8-817c-c52ef5c5d7d7",
@@ -6387,7 +6156,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-19fc1fd6-2e06-4c42-bd49-262365dab157",
@@ -6409,7 +6178,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0a86fca2-80c3-42c9-9ebf-1e8cad881d36",
@@ -6440,7 +6209,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-a17f90c8-a7d7-44ef-8fd5-eb15a757bc1e",
@@ -6471,7 +6240,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-6d262eb3-d591-4a70-8c61-8a4ae9781721",
@@ -6522,7 +6291,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-0da01c77-a49b-4b9d-ae18-49ece157b2d4",
@@ -6549,7 +6318,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-d9db94db-5fa7-4bdb-90ca-2f8afed511df",
@@ -6580,7 +6349,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-33f607f7-6894-4df1-90e6-4d1702a954c7",
@@ -6607,7 +6376,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-8e81e0e2-e4c5-4681-86ab-c22d3d207bac",
@@ -6634,7 +6403,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-988971ff-c23b-4d48-8372-abeb64dd9259",
@@ -6677,7 +6446,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-3fefa43e-350e-4085-a9c2-5eeda9bacd01",
@@ -6704,7 +6473,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-6ed3ea4e-bf18-4d86-8700-79ef79ec69c9",
@@ -6731,7 +6500,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-8eff00b8-bf86-4bf7-b1d4-b607f07132f1",
@@ -6758,7 +6527,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e0c1e57e-af70-465c-9adb-880b79e8d6be",
@@ -6789,7 +6558,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-ed19ae6c-9a1b-4f9e-aa0e-39e934a929d5",
@@ -6820,7 +6589,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-49f1ac7d-eb4a-43e0-be5c-792e553dc666",
@@ -6871,7 +6640,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e876ec32-b51d-4b14-af56-c13cde48646b",
@@ -6898,7 +6667,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-82d38a1d-980e-4a82-b65f-e359937305c0",
@@ -6925,7 +6694,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.851Z"
+      "fetchedAt": "2026-12-09T14:25:29.197Z"
     },
     {
       "id": "dk-authority-dk-e6812f62-32da-4691-b810-a174e3dd4601",
@@ -7095,6 +6864,116 @@
       "fetchedAt": "2026-12-02T09:34:09.423Z"
     },
     {
+      "id": "dk-authority-dk-59608b02-4362-471d-94ff-684f1e792ff7",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-59608b02-4362-471d-94ff-684f1e792ff7",
+      "warningNumber": "NM-1154-26 (P)",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T11:22:02.000Z",
+      "updatedAt": "2026-11-18T11:22:02.000Z",
+      "titleIs": "NM-1154-26 (P) · Denmark. Kattegat. Søby Rev E. Stone Reef to be established.",
+      "titleEn": "NM-1154-26 (P) · Denmark. Kattegat. Søby Rev E. Stone Reef to be established.",
+      "bodyIs": "Søby Rev E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4).\n1)\n55° 53.104'N - 010° 15.558'E\n2)\n55° 53.104'N - 010° 15.764'E\n3)\n55° 53.707'N - 010° 15.764'E\n4)\n55° 53.707'N - 010° 15.558'E\nDepths down to 1m can be expected in the area.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
+      "bodyEn": "Søby Rev E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 4).\n1)\n55° 53.104'N - 010° 15.558'E\n2)\n55° 53.104'N - 010° 15.764'E\n3)\n55° 53.707'N - 010° 15.764'E\n4)\n55° 53.707'N - 010° 15.558'E\nDepths down to 1m can be expected in the area.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.88506666666667,
+            "longitude": 10.2593
+          },
+          {
+            "latitude": 55.88506666666667,
+            "longitude": 10.262733333333333
+          },
+          {
+            "latitude": 55.89511666666667,
+            "longitude": 10.262733333333333
+          },
+          {
+            "latitude": 55.89511666666667,
+            "longitude": 10.2593
+          },
+          {
+            "latitude": 55.88506666666667,
+            "longitude": 10.2593
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-7e1c4e3d-6278-4dde-ad95-836a5f4b614c",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-7e1c4e3d-6278-4dde-ad95-836a5f4b614c",
+      "warningNumber": "NM-1153-26 (P)",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T11:20:24.000Z",
+      "updatedAt": "2026-11-18T11:20:24.000Z",
+      "titleIs": "NM-1153-26 (P) · Denmark. Kattegat. Hov Røn E. Stone Reef to be established.",
+      "titleEn": "NM-1153-26 (P) · Denmark. Kattegat. Hov Røn E. Stone Reef to be established.",
+      "bodyIs": "Hov Røn E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\n10)\n55° 54.105'N - 010° 18.013'E\nDepths down to 1m can be expected in the area. The area will be marked with yellow spar with cross topmark.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
+      "bodyEn": "Hov Røn E\nStone Reef to be established\nIn the periode 1. December 2026 - 30. April 2027 , a stone reef will be established in the area bounded by a line through positions 1) - 10).\n1)\n55° 54.704'N - 010° 18.013'E\n2)\n55° 54.704'N - 010° 18.423'E\n3)\n55° 54.862'N - 010° 18.423'E\n4)\n55° 54.862'N - 010° 18.557'E\n5)\n55° 54.610'N - 010° 18.557'E\n6)\n55° 54.610'N - 010° 18.142'E\n7)\n55° 54.210'N - 010° 18.142'E\n8)\n55° 54.210'N - 010° 18.713'E\n9)\n55° 54.105'N - 010° 18.713'E\n10)\n55° 54.105'N - 010° 18.013'E\nDepths down to 1m can be expected in the area. The area will be marked with yellow spar with cross topmark.\nThe work is being carried out by the vessels » ELISABETH HØJ « (OYRQ2) , which can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: HØJ Marine 16. november 2026\nCharts: 154, 103",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.300216666666667
+          },
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.30705
+          },
+          {
+            "latitude": 55.914366666666666,
+            "longitude": 10.30705
+          },
+          {
+            "latitude": 55.914366666666666,
+            "longitude": 10.309283333333333
+          },
+          {
+            "latitude": 55.91016666666667,
+            "longitude": 10.309283333333333
+          },
+          {
+            "latitude": 55.91016666666667,
+            "longitude": 10.302366666666666
+          },
+          {
+            "latitude": 55.9035,
+            "longitude": 10.302366666666666
+          },
+          {
+            "latitude": 55.9035,
+            "longitude": 10.311883333333334
+          },
+          {
+            "latitude": 55.90175,
+            "longitude": 10.311883333333334
+          },
+          {
+            "latitude": 55.90175,
+            "longitude": 10.300216666666667
+          },
+          {
+            "latitude": 55.91173333333333,
+            "longitude": 10.300216666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
       "id": "dk-authority-dk-eba6b35d-1c90-4a86-b218-fa03fba43667",
       "authority": "Danish Maritime Authority",
       "country": "DK",
@@ -7157,6 +7036,197 @@
       "fetchedAt": "2026-11-24T07:21:59.321Z"
     },
     {
+      "id": "dk-authority-dk-35d1d383-18bb-4459-961d-9c2525fcec0b",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-35d1d383-18bb-4459-961d-9c2525fcec0b",
+      "warningNumber": "NM-1149-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T08:25:47.000Z",
+      "updatedAt": "2026-11-18T08:25:47.000Z",
+      "titleIs": "NM-1149-26 · Denmark. The Little Belt. Vejle Fjord. Cable works completed.",
+      "titleEn": "NM-1149-26 · Denmark. The Little Belt. Vejle Fjord. Cable works completed.",
+      "bodyIs": "Vejle Fjord\nCable works completed\n1)\n55° 42.174'N - 009° 42.274'E\n2)\n55° 42.199'N - 009° 42.559'E\n3)\n55° 39.857'N - 009° 43.184'E\n4)\n55° 39.929'N - 009° 42.844'E\nSource: JD-Contractor A/S 16 November 2026\nCharts: 157, 114, 103",
+      "bodyEn": "Vejle Fjord\nCable works completed\n1)\n55° 42.174'N - 009° 42.274'E\n2)\n55° 42.199'N - 009° 42.559'E\n3)\n55° 39.857'N - 009° 43.184'E\n4)\n55° 39.929'N - 009° 42.844'E\nSource: JD-Contractor A/S 16 November 2026\nCharts: 157, 114, 103",
+      "category": "cable-or-pipeline",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.7029,
+            "longitude": 9.704566666666667
+          },
+          {
+            "latitude": 55.703316666666666,
+            "longitude": 9.709316666666666
+          },
+          {
+            "latitude": 55.66428333333333,
+            "longitude": 9.719733333333334
+          },
+          {
+            "latitude": 55.665483333333334,
+            "longitude": 9.714066666666668
+          },
+          {
+            "latitude": 55.7029,
+            "longitude": 9.704566666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-8550c809-4234-4e07-8e7e-c9c511a1e367",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-8550c809-4234-4e07-8e7e-c9c511a1e367",
+      "warningNumber": "NM-1148-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T08:24:23.000Z",
+      "updatedAt": "2026-11-18T08:24:23.000Z",
+      "titleIs": "NM-1148-26 · Denmark. Kattegat. Paludans Flak N. Buoyage on station.",
+      "titleEn": "NM-1148-26 · Denmark. Kattegat. Paludans Flak N. Buoyage on station.",
+      "bodyIs": "Paludans Flak N\nBuoyage on station\n55° 44.342'N - 010° 33.970'E, North cardinal pillar buoy, Q.\nSource: Wind Estate A/S 17 November 2026\nCharts: 141, 114, 112",
+      "bodyEn": "Paludans Flak N\nBuoyage on station\n55° 44.342'N - 010° 33.970'E, North cardinal pillar buoy, Q.\nSource: Wind Estate A/S 17 November 2026\nCharts: 141, 114, 112",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 55.73903333333334,
+            "longitude": 10.566166666666666
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-e2900991-392e-42ba-9563-3d980336451d",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-e2900991-392e-42ba-9563-3d980336451d",
+      "warningNumber": "NM-1147-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T08:04:12.000Z",
+      "updatedAt": "2026-11-18T08:04:12.000Z",
+      "titleIs": "NM-1147-26 · Denmark. The Liim Fiord. Lovns Bredning. Virksund. Buoyage withdrawn.",
+      "titleEn": "NM-1147-26 · Denmark. The Liim Fiord. Lovns Bredning. Virksund. Buoyage withdrawn.",
+      "bodyIs": "Lovns Bredning. Virksund\nBuoyage withdrawn\n56° 36.552'N - 009° 17.740'E, green spar buoy with topmark.\nSource: BRS 13 November 2026\nCharts: 109",
+      "bodyEn": "Lovns Bredning. Virksund\nBuoyage withdrawn\n56° 36.552'N - 009° 17.740'E, green spar buoy with topmark.\nSource: BRS 13 November 2026\nCharts: 109",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 56.6092,
+            "longitude": 9.295666666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-92ee4cec-b67d-450c-bd51-2a93bfb1de3f",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-92ee4cec-b67d-450c-bd51-2a93bfb1de3f",
+      "warningNumber": "NM-1146-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T08:02:32.000Z",
+      "updatedAt": "2026-11-18T08:02:33.000Z",
+      "titleIs": "NM-1146-26 · Denmark. Kattegat. Frederikshavn NE. AUV testing completed.",
+      "titleEn": "NM-1146-26 · Denmark. Kattegat. Frederikshavn NE. AUV testing completed.",
+      "bodyIs": "Frederikshavn NE\nAUV testing completed\n1)\n57° 46.260'N - 010° 43.140'E\n2)\n57° 47.880'N - 011° 01.980'E\n3)\n57° 30.420'N - 011° 19.260'E\n4)\n57° 24.300'N - 010° 39.900'E\n5)\n57° 34.500'N - 010° 27.840'E\n6)\n57° 46.260'N - 010° 43.140'E\nSource: CPH Global 17 November 2026\nCharts: 123, 101, 100, 92",
+      "bodyEn": "Frederikshavn NE\nAUV testing completed\n1)\n57° 46.260'N - 010° 43.140'E\n2)\n57° 47.880'N - 011° 01.980'E\n3)\n57° 30.420'N - 011° 19.260'E\n4)\n57° 24.300'N - 010° 39.900'E\n5)\n57° 34.500'N - 010° 27.840'E\n6)\n57° 46.260'N - 010° 43.140'E\nSource: CPH Global 17 November 2026\nCharts: 123, 101, 100, 92",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 57.771000000000015,
+            "longitude": 10.719
+          },
+          {
+            "latitude": 57.798,
+            "longitude": 11.033
+          },
+          {
+            "latitude": 57.507000000000005,
+            "longitude": 11.321
+          },
+          {
+            "latitude": 57.405,
+            "longitude": 10.665
+          },
+          {
+            "latitude": 57.57499999999999,
+            "longitude": 10.464
+          },
+          {
+            "latitude": 57.771000000000015,
+            "longitude": 10.719
+          },
+          {
+            "latitude": 57.771000000000015,
+            "longitude": 10.719
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-d8bf0d27-0b7c-4343-9ad8-1f11988d24ce",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-d8bf0d27-0b7c-4343-9ad8-1f11988d24ce",
+      "warningNumber": "NM-1145-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T05:43:10.000Z",
+      "updatedAt": "2026-11-18T05:43:10.000Z",
+      "titleIs": "NM-1145-26 · Denmark. Skagerrak. Hirtshals NW. Test of measuring equipment completed.",
+      "titleEn": "NM-1145-26 · Denmark. Skagerrak. Hirtshals NW. Test of measuring equipment completed.",
+      "bodyIs": "Hirtshals NW\nTest of measuring equipment completed\n1)\n57° 53.604'N - 009° 27.216'E\n2)\n57° 53.604'N - 009° 32.154'E\n3)\n57° 52.086'N - 009° 32.169'E\n4)\n57° 52.086'N - 009° 27.221'E\nSource: SDK Shipping A/S 16 November 2026\nCharts: 92",
+      "bodyEn": "Hirtshals NW\nTest of measuring equipment completed\n1)\n57° 53.604'N - 009° 27.216'E\n2)\n57° 53.604'N - 009° 32.154'E\n3)\n57° 52.086'N - 009° 32.169'E\n4)\n57° 52.086'N - 009° 27.221'E\nSource: SDK Shipping A/S 16 November 2026\nCharts: 92",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 57.893395,
+            "longitude": 9.453596666666666
+          },
+          {
+            "latitude": 57.893395,
+            "longitude": 9.5359
+          },
+          {
+            "latitude": 57.86810166666666,
+            "longitude": 9.536148333333333
+          },
+          {
+            "latitude": 57.86810166666666,
+            "longitude": 9.453681666666665
+          },
+          {
+            "latitude": 57.893395,
+            "longitude": 9.453596666666666
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
       "id": "dk-authority-dk-df35e698-c340-411a-bdd9-586ec7392c4d",
       "authority": "Danish Maritime Authority",
       "country": "DK",
@@ -7186,6 +7256,111 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-12-02T09:34:09.423Z"
+    },
+    {
+      "id": "dk-authority-dk-6e3ac6b4-ded7-4954-aca2-3168a100ee00",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-6e3ac6b4-ded7-4954-aca2-3168a100ee00",
+      "warningNumber": "NM-1143-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-18T05:37:04.000Z",
+      "updatedAt": "2026-11-18T05:37:04.000Z",
+      "titleIs": "NM-1143-26 · Denmark. The Waters South of Zealand. Grønsund. Seasonally deployed racing mark to be deployed.",
+      "titleEn": "NM-1143-26 · Denmark. The Waters South of Zealand. Grønsund. Seasonally deployed racing mark to be deployed.",
+      "bodyIs": "Grønsund\nSeasonally deployed racing mark  to be deployed\nEvery year in the period 1 April - 15 October, a racing mark will be deployed as stated.\n54° 54.0'N - 012° 00.8'E, yellow spar buoy with flag topmark.\nSource: Sejl- og Motorbådsklubben Grønsund 17 November 2026\nCharts: 162, 198, 104",
+      "bodyEn": "Grønsund\nSeasonally deployed racing mark  to be deployed\nEvery year in the period 1 April - 15 October, a racing mark will be deployed as stated.\n54° 54.0'N - 012° 00.8'E, yellow spar buoy with flag topmark.\nSource: Sejl- og Motorbådsklubben Grønsund 17 November 2026\nCharts: 162, 198, 104",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 54.9,
+            "longitude": 12.013333333333334
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-cfdf45a0-6230-4803-90ec-db6354d73bcd",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-cfdf45a0-6230-4803-90ec-db6354d73bcd",
+      "warningNumber": "NM-1142-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-17T09:18:24.000Z",
+      "updatedAt": "2026-11-17T09:18:24.000Z",
+      "titleIs": "NM-1142-26 · Denmark. The Sound. Københavns Havn. Tuborg Syd. Construction Works completed. Prohibited area cancelled. Buoyage withdrawn.",
+      "titleEn": "NM-1142-26 · Denmark. The Sound. Københavns Havn. Tuborg Syd. Construction Works completed. Prohibited area cancelled. Buoyage withdrawn.",
+      "bodyIs": "Københavns Havn. Tuborg Syd\nConstruction Works completed. Prohibited area cancelled. Buoyage withdrawn.\n1)\n55° 43.410'N - 012° 35.210'E\nyellow spar buoy with cross topmark\n2)\n55° 43.360'N - 012° 35.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.310'N - 012° 35.050'E\nyellow spar buoy with cross topmark\nSource: CG Jensen A/S 16 November 2026\nCharts: 134, 133, 132, 131, 104, 102",
+      "bodyEn": "Københavns Havn. Tuborg Syd\nConstruction Works completed. Prohibited area cancelled. Buoyage withdrawn.\n1)\n55° 43.410'N - 012° 35.210'E\nyellow spar buoy with cross topmark\n2)\n55° 43.360'N - 012° 35.190'E\nyellow spar buoy with cross topmark\n3)\n55° 43.310'N - 012° 35.050'E\nyellow spar buoy with cross topmark\nSource: CG Jensen A/S 16 November 2026\nCharts: 134, 133, 132, 131, 104, 102",
+      "category": "works",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 55.7235,
+            "longitude": 12.586833333333333
+          },
+          {
+            "latitude": 55.72266666666667,
+            "longitude": 12.586500000000001
+          },
+          {
+            "latitude": 55.721833333333336,
+            "longitude": 12.584166666666665
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-df7eb7f1-4adf-4002-8bc7-129c16e46b2f",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-df7eb7f1-4adf-4002-8bc7-129c16e46b2f",
+      "warningNumber": "NM-1141-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-17T09:11:06.000Z",
+      "updatedAt": "2026-11-17T09:11:06.000Z",
+      "titleIs": "NM-1141-26 · Denmark. The Baltic Sea. Rønne. Vesthavnen. Construction works completed.",
+      "titleEn": "NM-1141-26 · Denmark. The Baltic Sea. Rønne. Vesthavnen. Construction works completed.",
+      "bodyIs": "Rønne. Vesthavnen.\nConstruction works completed\n1)\n55° 05.887'N - 014° 41.396'E\n2)\n55° 05.981'N - 014° 41.384'E\n3)\n55° 05.977'N - 014° 41.280'E\n4)\n55° 05.833'N - 014° 41.239'E\nSource: Depenbrock Scandinavia 16 November 2026\nCharts: 189, 188",
+      "bodyEn": "Rønne. Vesthavnen.\nConstruction works completed\n1)\n55° 05.887'N - 014° 41.396'E\n2)\n55° 05.981'N - 014° 41.384'E\n3)\n55° 05.977'N - 014° 41.280'E\n4)\n55° 05.833'N - 014° 41.239'E\nSource: Depenbrock Scandinavia 16 November 2026\nCharts: 189, 188",
+      "category": "works",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.09811666666667,
+            "longitude": 14.689933333333334
+          },
+          {
+            "latitude": 55.09968333333333,
+            "longitude": 14.689733333333333
+          },
+          {
+            "latitude": 55.09961666666667,
+            "longitude": 14.688
+          },
+          {
+            "latitude": 55.09721666666667,
+            "longitude": 14.687316666666666
+          },
+          {
+            "latitude": 55.09811666666667,
+            "longitude": 14.689933333333334
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
     },
     {
       "id": "dk-authority-dk-9b7841ab-cab7-4100-a03b-d0bf93d4bb86",
@@ -7241,6 +7416,69 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-12-02T09:34:09.423Z"
+    },
+    {
+      "id": "dk-authority-dk-f541fdd5-dab6-46af-ad49-e35ad3f9c942",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-f541fdd5-dab6-46af-ad49-e35ad3f9c942",
+      "warningNumber": "NM-1139-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-13T12:26:44.000Z",
+      "updatedAt": "2026-11-13T12:26:45.000Z",
+      "titleIs": "NM-1139-26 · Denmark. Kattegat. Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro. Construction works completed.",
+      "titleEn": "NM-1139-26 · Denmark. Kattegat. Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro. Construction works completed.",
+      "bodyIs": "Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro\nConstruction works completed\nThe passage span of Kronprins Frederiks Bro is open for passage. The buoyage in positions 1) - 10) has been withdrawn.\n1)\n55° 50.597'N - 012° 02.367'E\nyellow spar buoy with cross topmark\n2)\n55° 50.605'N - 012° 02.396'E\nyellow spar buoy with cross topmark\n3)\n55° 50.614'N - 012° 02.432'E\nyellow spar buoy with cross topmark\n4)\n55° 50.579'N - 012° 02.383'E\nyellow spar buoy with cross topmark\n5)\n55° 50.586'N - 012° 02.411'E\nyellow spar buoy with cross topmark\n6)\n55° 50.597'N - 012° 02.447'E\nyellow spar buoy with cross topmark\n7)\n55° 50.614'N - 012° 02.457'E\ngreen spar buoy with cross topmark\n8)\n55° 50.621'N - 012° 02.480'E\nred spar buoy with topmark\n9)\n55° 50.608'N - 012° 02.462'E\ngreen spar buoy with topmark\n10)\n55° 50.614'N - 012° 02.487'E\nred spar buoy with topmark\nSource: Kronprins Frederiks Bro 13 November 2026\nCharts: 118, 117, 102, 100",
+      "bodyEn": "Roskilde Fjord. Frederikssund. Kronprins Frederiks Bro\nConstruction works completed\nThe passage span of Kronprins Frederiks Bro is open for passage. The buoyage in positions 1) - 10) has been withdrawn.\n1)\n55° 50.597'N - 012° 02.367'E\nyellow spar buoy with cross topmark\n2)\n55° 50.605'N - 012° 02.396'E\nyellow spar buoy with cross topmark\n3)\n55° 50.614'N - 012° 02.432'E\nyellow spar buoy with cross topmark\n4)\n55° 50.579'N - 012° 02.383'E\nyellow spar buoy with cross topmark\n5)\n55° 50.586'N - 012° 02.411'E\nyellow spar buoy with cross topmark\n6)\n55° 50.597'N - 012° 02.447'E\nyellow spar buoy with cross topmark\n7)\n55° 50.614'N - 012° 02.457'E\ngreen spar buoy with cross topmark\n8)\n55° 50.621'N - 012° 02.480'E\nred spar buoy with topmark\n9)\n55° 50.608'N - 012° 02.462'E\ngreen spar buoy with topmark\n10)\n55° 50.614'N - 012° 02.487'E\nred spar buoy with topmark\nSource: Kronprins Frederiks Bro 13 November 2026\nCharts: 118, 117, 102, 100",
+      "category": "works",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 55.84328333333332,
+            "longitude": 12.03945
+          },
+          {
+            "latitude": 55.843416666666656,
+            "longitude": 12.039933333333332
+          },
+          {
+            "latitude": 55.843566666666675,
+            "longitude": 12.040533333333332
+          },
+          {
+            "latitude": 55.84298333333331,
+            "longitude": 12.039716666666667
+          },
+          {
+            "latitude": 55.84309999999999,
+            "longitude": 12.040183333333333
+          },
+          {
+            "latitude": 55.84328333333332,
+            "longitude": 12.040783333333334
+          },
+          {
+            "latitude": 55.843566666666675,
+            "longitude": 12.040949999999999
+          },
+          {
+            "latitude": 55.8436833333333,
+            "longitude": 12.041333333333334
+          },
+          {
+            "latitude": 55.84346666666667,
+            "longitude": 12.041033333333333
+          },
+          {
+            "latitude": 55.843566666666675,
+            "longitude": 12.04145
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
     },
     {
       "id": "dk-authority-dk-6e71f7c9-59d8-440f-aaac-c9230372815d",
@@ -7342,6 +7580,88 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-11-24T07:21:59.321Z"
+    },
+    {
+      "id": "dk-authority-dk-8ddbf7d3-7618-417e-9652-05820623f854",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-8ddbf7d3-7618-417e-9652-05820623f854",
+      "warningNumber": "NM-1133-26",
+      "status": "inactive",
+      "publishedAt": "2026-11-13T08:46:46.000Z",
+      "updatedAt": "2026-11-13T08:46:46.000Z",
+      "titleIs": "NM-1133-26 · Denmark. The Waters South of Zealand. Guldborg Sund. Kong Frederik IX's Bro. Bridge leaf open.",
+      "titleEn": "NM-1133-26 · Denmark. The Waters South of Zealand. Guldborg Sund. Kong Frederik IX's Bro. Bridge leaf open.",
+      "bodyIs": "Guldborg Sund. Kong Frederik IX's Bro\nBridge leaf open\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nSource: MT Højgaard Danmark A/S 13 November 2026\nCharts: 163, 197, 160",
+      "bodyEn": "Guldborg Sund. Kong Frederik IX's Bro\nBridge leaf open\n54° 45.531'N - 011° 51.972'E, Kong Frederik IX's Bro.\nSource: MT Højgaard Danmark A/S 13 November 2026\nCharts: 163, 197, 160",
+      "category": "other",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 54.75885,
+            "longitude": 11.8662
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-1c550e06-1f26-4da3-8d1b-d8398cc4b07a",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-1c550e06-1f26-4da3-8d1b-d8398cc4b07a",
+      "warningNumber": "NM-1131-26 (T)",
+      "status": "inactive",
+      "publishedAt": "2026-11-12T11:54:01.000Z",
+      "updatedAt": "2026-12-07T13:52:05.000Z",
+      "titleIs": "NM-1131-26 (T) · Denmark. The North Sea. Horns Rev. Seabed surveys.",
+      "titleEn": "NM-1131-26 (T) · Denmark. The North Sea. Horns Rev. Seabed surveys.",
+      "bodyIs": "Horns Rev\nSeabed surveys\nUntil endning November 2026, seabed surveys are being carried out in an area bounded by a line through positions 1) - 7).\n1)\n55° 44.525'N - 007° 32.042'E\n2)\n55° 45.063'N - 007° 42.568'E\n3)\n55° 43.227'N - 007° 42.472'E\n4)\n55° 41.997'N - 007° 45.370'E\n5)\n55° 41.098'N - 007° 48.373'E\n6)\n55° 37.644'N - 007° 41.405'E\n7)\n55° 40.456'N - 007° 33.877'E\nThe surveys are being carried out from the USVs (Unmanned Surface Vessel) »X23« (MMIM8) and »X26« (MOQM9), which can both be contacted on VHF channel 16.\nDuring transit to the survey area, the USVs are towed and escorted by the vessel »FIRMUS« (OYJX2), which can be contacted on VHF channel 16.\nThe USVs are, at times, towing equipment.\nMariners are requested to pass with caution.\nSource: XOCEAN 11 November 2026\nCharts: 61, 94, 93",
+      "bodyEn": "Horns Rev\nSeabed surveys\nUntil endning November 2026, seabed surveys are being carried out in an area bounded by a line through positions 1) - 7).\n1)\n55° 44.525'N - 007° 32.042'E\n2)\n55° 45.063'N - 007° 42.568'E\n3)\n55° 43.227'N - 007° 42.472'E\n4)\n55° 41.997'N - 007° 45.370'E\n5)\n55° 41.098'N - 007° 48.373'E\n6)\n55° 37.644'N - 007° 41.405'E\n7)\n55° 40.456'N - 007° 33.877'E\nThe surveys are being carried out from the USVs (Unmanned Surface Vessel) »X23« (MMIM8) and »X26« (MOQM9), which can both be contacted on VHF channel 16.\nDuring transit to the survey area, the USVs are towed and escorted by the vessel »FIRMUS« (OYJX2), which can be contacted on VHF channel 16.\nThe USVs are, at times, towing equipment.\nMariners are requested to pass with caution.\nSource: XOCEAN 11 November 2026\nCharts: 61, 94, 93",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.74208333333334,
+            "longitude": 7.534033333333333
+          },
+          {
+            "latitude": 55.75104999999999,
+            "longitude": 7.709466666666667
+          },
+          {
+            "latitude": 55.72045,
+            "longitude": 7.707866666666667
+          },
+          {
+            "latitude": 55.69995,
+            "longitude": 7.756166666666667
+          },
+          {
+            "latitude": 55.68496666666667,
+            "longitude": 7.806216666666666
+          },
+          {
+            "latitude": 55.627399999999994,
+            "longitude": 7.690083333333334
+          },
+          {
+            "latitude": 55.674266666666654,
+            "longitude": 7.564616666666667
+          },
+          {
+            "latitude": 55.74208333333334,
+            "longitude": 7.534033333333333
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
     },
     {
       "id": "dk-authority-dk-95e22b8b-e247-4100-ae51-c25c551c4a1a",
@@ -7859,6 +8179,65 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-11-17T02:25:00.947Z"
+    },
+    {
+      "id": "dk-authority-dk-24f58a2e-3518-4d56-ad91-96514883223d",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-24f58a2e-3518-4d56-ad91-96514883223d",
+      "warningNumber": "NM-1111-26 (T)",
+      "status": "inactive",
+      "publishedAt": "2026-11-06T12:46:49.000Z",
+      "updatedAt": "2026-12-07T13:47:07.000Z",
+      "titleIs": "NM-1111-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
+      "titleEn": "NM-1111-26 (T) · Denmark. The Sound. TSS \"In the Sound\". Ellekilde Hage. Cable works.",
+      "bodyIs": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 49 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 2 November 2026\nCharts: 131, 102",
+      "bodyEn": "TSS \"In the Sound\". Ellekilde Hage\nCable works\nUntil week 49 2026 , cable works will be carried out within an area bounded by a line through positions 1) - 8).\n1)\n56° 05.533'N - 012° 29.112'E\n2)\n56° 05.788'N - 012° 29.201'E\n3)\n56° 05.862'N - 012° 29.327'E\n4)\n56° 06.965'N - 012° 32.299'E\n5)\n56° 06.842'N - 012° 32.551'E\n6)\n56° 05.633'N - 012° 29.813'E\n7)\n56° 05.488'N - 012° 29.677'E\n8)\n56° 05.484'N - 012° 29.357'E\nThe work will be carried out by »HENRY P. LANDING « (OZZZ2) , »CABLR ONE « (OVZC2) and multiple support vessels which all can be contacted on VHF CH 8 adn 16.\nMariners are requested to pass with caution.\nSource: JD-Contractors A/S 2 November 2026\nCharts: 131, 102",
+      "category": "cable-or-pipeline",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.0922195,
+            "longitude": 12.485202999999998
+          },
+          {
+            "latitude": 56.09646380000001,
+            "longitude": 12.486678333333336
+          },
+          {
+            "latitude": 56.09769840000001,
+            "longitude": 12.488783833333333
+          },
+          {
+            "latitude": 56.11608018333337,
+            "longitude": 12.538317666666666
+          },
+          {
+            "latitude": 56.11402718333335,
+            "longitude": 12.542512666666667
+          },
+          {
+            "latitude": 56.09388118333334,
+            "longitude": 12.496875833333334
+          },
+          {
+            "latitude": 56.09145938333336,
+            "longitude": 12.494621166666668
+          },
+          {
+            "latitude": 56.091400300000004,
+            "longitude": 12.489282166666667
+          },
+          {
+            "latitude": 56.0922195,
+            "longitude": 12.485202999999998
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
     },
     {
       "id": "dk-authority-dk-977f9cc8-a972-421e-8ad5-372714231404",
@@ -13237,6 +13616,116 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-10-23T11:27:35.096Z"
+    },
+    {
+      "id": "dk-authority-dk-426cdb25-facf-49dc-aa09-fba761015f78",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-426cdb25-facf-49dc-aa09-fba761015f78",
+      "warningNumber": "NM-920-26 (T)",
+      "status": "inactive",
+      "publishedAt": "2026-09-28T08:51:18.000Z",
+      "updatedAt": "2026-12-07T11:10:02.000Z",
+      "titleIs": "NM-920-26 (T) · Denmark. The North Sea. Siri Felt S. Seabed survey.",
+      "titleEn": "NM-920-26 (T) · Denmark. The North Sea. Siri Felt S. Seabed survey.",
+      "bodyIs": "Siri Felt S\nSeabed survey\nUntil 30 November 2026 , seabead surveys are being carried out in an area bounded by a line through positions 1) - 9).\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nThe surveys are being carried out from the vessel » OCEAN OBSERVER « (GHXX), which can be contacted on VHF channel 16.\nMariners are rquested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
+      "bodyEn": "Siri Felt S\nSeabed survey\nUntil 30 November 2026 , seabead surveys are being carried out in an area bounded by a line through positions 1) - 9).\n1)\n56° 23.083'N - 004° 46.670'E\n2)\n56° 23.420'N - 004° 48.583'E\n3)\n56° 24.597'N - 005° 07.377'E\n4)\n56° 23.880'N - 005° 13.195'E\n5)\n56° 23.615'N - 005° 14.690'E\n6)\n56° 22.375'N - 005° 14.023'E\n7)\n56° 22.028'N - 004° 47.970'E\n8)\n56° 22.540'N - 004° 46.877'E\n9)\n56° 23.083'N - 004° 46.670'E\nThe surveys are being carried out from the vessel » OCEAN OBSERVER « (GHXX), which can be contacted on VHF channel 16.\nMariners are rquested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          },
+          {
+            "latitude": 56.3903333333333,
+            "longitude": 4.8097216666666665
+          },
+          {
+            "latitude": 56.40994499999999,
+            "longitude": 5.122945
+          },
+          {
+            "latitude": 56.397999999999996,
+            "longitude": 5.219916666666666
+          },
+          {
+            "latitude": 56.39358333333334,
+            "longitude": 5.244833333333333
+          },
+          {
+            "latitude": 56.37291666666667,
+            "longitude": 5.233721666666667
+          },
+          {
+            "latitude": 56.36713833333337,
+            "longitude": 4.7995
+          },
+          {
+            "latitude": 56.37566666666666,
+            "longitude": 4.781278333333332
+          },
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          },
+          {
+            "latitude": 56.38472166666668,
+            "longitude": 4.7778333333333345
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
+      "id": "dk-authority-dk-48e20222-9452-4358-bae3-c40707491f94",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-48e20222-9452-4358-bae3-c40707491f94",
+      "warningNumber": "NM-919-26 (T)",
+      "status": "inactive",
+      "publishedAt": "2026-09-28T08:47:57.000Z",
+      "updatedAt": "2026-12-07T11:06:46.000Z",
+      "titleIs": "NM-919-26 (T) · Denmark. The North Sea. Jyske Rev W. Seabed survey.",
+      "titleEn": "NM-919-26 (T) · Denmark. The North Sea. Jyske Rev W. Seabed survey.",
+      "bodyIs": "Jyske Rev W\nSeabed survey\nUntil 30 November 2026 , seabed surveys will be carried out in an area bounded by a line through positions 1) - 5).\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nThe work will be carried out by the vessel » OCEAN OBSERVER « (GHXX), that can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
+      "bodyEn": "Jyske Rev W\nSeabed survey\nUntil 30 November 2026 , seabed surveys will be carried out in an area bounded by a line through positions 1) - 5).\n1)\n56° 49.815'N - 007° 07.255'E\n2)\n56° 47.772'N - 007° 07.030'E\n3)\n56° 47.895'N - 007° 03.307'E\n4)\n56° 49.938'N - 007° 03.528'E\n5)\n56° 49.815'N - 007° 07.255'E\nThe work will be carried out by the vessel » OCEAN OBSERVER « (GHXX), that can be contacted on VHF channel 16.\nMariners are requested to pass with caution.\nSource: TotalEnergies EP Danmark A/S 25 September 2026\nCharts: 93",
+      "category": "other",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          },
+          {
+            "latitude": 56.79620000000003,
+            "longitude": 7.117166666666668
+          },
+          {
+            "latitude": 56.798249999999996,
+            "longitude": 7.055116666666667
+          },
+          {
+            "latitude": 56.832300000000004,
+            "longitude": 7.058800000000001
+          },
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          },
+          {
+            "latitude": 56.830250000000035,
+            "longitude": 7.120916666666666
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
     },
     {
       "id": "dk-authority-dk-f336558b-922c-48eb-ae74-3b8378b4975c",
@@ -19617,6 +20106,45 @@
       "fetchedAt": "2026-09-29T09:32:42.388Z"
     },
     {
+      "id": "dk-authority-dk-4261133a-02d5-4140-800c-1b29fd2571ba",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "ntm-dma-dk-4261133a-02d5-4140-800c-1b29fd2571ba",
+      "warningNumber": "NM-705-26 (T)",
+      "status": "inactive",
+      "publishedAt": "2026-07-29T07:14:33.000Z",
+      "updatedAt": "2026-11-09T11:45:14.000Z",
+      "titleIs": "NM-705-26 (T) · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage temporarily unlit. Buoyage lit.",
+      "titleEn": "NM-705-26 (T) · Denmark. The Little Belt. Vejle Fjord. Træskohage W. Buoyage temporarily unlit. Buoyage lit.",
+      "bodyIs": "Vejle Fjord. Træskohage W\nBuoyage temporarily unlit. Buoyage lit.\nUntil further notice , the buoyage in positions 1) and 2) is unlit, and the buoyage in positions 3) and 4) is lit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: Vejle Fjordhave 15 July 2026\nCharts: 157, 114, 103",
+      "bodyEn": "Vejle Fjord. Træskohage W\nBuoyage temporarily unlit. Buoyage lit.\nUntil further notice , the buoyage in positions 1) and 2) is unlit, and the buoyage in positions 3) and 4) is lit.\n1)\n55° 41.203'N - 009° 43.637'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n2)\n55° 41.146'N - 009° 43.772'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n3)\n55° 41.091'N - 009° 43.708'E\nyellow spar buoy with cross topmark, Fl.Y.5s\n4)\n55° 41.154'N - 009° 43.575'E\nyellow spar buoy with cross topmark, Fl.Y.5s\nSource: Vejle Fjordhave 15 July 2026\nCharts: 157, 114, 103",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "multi-point",
+        "coordinates": [
+          {
+            "latitude": 55.68671666666667,
+            "longitude": 9.727283333333334
+          },
+          {
+            "latitude": 55.685766666666666,
+            "longitude": 9.729533333333332
+          },
+          {
+            "latitude": 55.68485,
+            "longitude": 9.728466666666666
+          },
+          {
+            "latitude": 55.6859,
+            "longitude": 9.72625
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-08T14:22:00.851Z"
+    },
+    {
       "id": "dk-authority-dk-ac881ae9-dc31-4fea-a0da-6b95fecaf631",
       "authority": "Danish Maritime Authority",
       "country": "DK",
@@ -23339,7 +23867,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-6d1d05e9-a634-4d08-952f-93986a5ed4e2",
@@ -23382,7 +23910,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-00d2c26b-a340-46df-8e5c-ee6e98d8610f",
@@ -23429,7 +23957,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-2d82a070-bf2b-495a-82aa-a057a1280c7c",
@@ -23472,7 +24000,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-df7d320c-42e3-47a0-b0c2-525c3736d17d",
@@ -23499,7 +24027,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-c3000032-dc55-46a9-af3a-e4ae4f0487b5",
@@ -23526,7 +24054,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-c3dddc69-d48c-410b-a9e4-24a74061c2e2",
@@ -23553,7 +24081,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-fd367f0d-fc23-4715-af6a-692b347693af",
@@ -23580,7 +24108,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-08T14:22:00.555Z"
+      "fetchedAt": "2026-12-09T14:25:28.856Z"
     },
     {
       "id": "dk-authority-gl-72a99c06-1f7d-40a7-9625-1fb0495b4eb9",
