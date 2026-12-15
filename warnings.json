@@ -1,149 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T22:23:20.596Z",
-  "version": "14dbea51b48359e22807d6d6f313414c8f0a8f6dbe4670b58f74f5caf2e0a2a3",
+  "generatedAt": "2026-12-15T00:45:55.907Z",
+  "version": "65d7688929c6d7df0cf248d678bdd24e85a00c7a27e4efbc13bd1c36785e0670",
   "records": [
     {
-      "id": "dk-authority-dk-aa2e6dd7-2453-46c2-9734-cfdbfca83d04",
+      "id": "dk-authority-dk-9fd52af7-5685-4612-b7b3-bc6f46f3143d",
       "authority": "Danish Maritime Authority",
       "country": "DK",
-      "sourceId": "dma-dk-aa2e6dd7-2453-46c2-9734-cfdbfca83d04",
-      "warningNumber": "Local Warning-303-26",
-      "status": "active",
-      "publishedAt": "2026-12-14T14:46:11.000Z",
-      "updatedAt": "2026-12-14T14:46:11.000Z",
-      "titleIs": "Local Warning-303-26 · Denmark. Kattegat. Ålbæk Havn. Reduced depth.",
-      "titleEn": "Local Warning-303-26 · Denmark. Kattegat. Ålbæk Havn. Reduced depth.",
-      "bodyIs": "Ålbæk Havn\nReduced depth\nWater depths down to 1.9m\nhave been observed\nin pos.\n57° 35.5'N - 010° 25.7'E\nin the entrance to Ålbæk Havn.\nMariners are advised to keep well clear.",
-      "bodyEn": "Ålbæk Havn\nReduced depth\nWater depths down to 1.9m\nhave been observed\nin pos.\n57° 35.5'N - 010° 25.7'E\nin the entrance to Ålbæk Havn.\nMariners are advised to keep well clear.",
-      "category": "other",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 57.5924,
-            "longitude": 10.429133333333333
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-8916dc48-52e4-4567-a1c8-53ba2476ac85",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-8916dc48-52e4-4567-a1c8-53ba2476ac85",
-      "warningNumber": "NW-483-26",
-      "status": "active",
-      "publishedAt": "2026-12-14T13:26:01.000Z",
-      "updatedAt": "2026-12-14T13:26:01.000Z",
-      "titleIs": "NW-483-26 · Denmark. DGPS unreliable.",
-      "titleEn": "NW-483-26 · Denmark. DGPS unreliable.",
-      "bodyIs": "DGPS unreliable\nBlåvand\nDGPS-station\nin pos. 55° 33.5'N - 008° 05.0'E\nand frequency 290.0 kHz\nis unreliable\nthe 15 th December 2026 from 1100 to 1400 UTC.",
-      "bodyEn": "DGPS unreliable\nBlåvand\nDGPS-station\nin pos. 55° 33.5'N - 008° 05.0'E\nand frequency 290.0 kHz\nis unreliable\nthe 15 th December 2026 from 1100 to 1400 UTC.",
-      "category": "other",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 55.5578498840332,
-            "longitude": 8.08320140838623
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-cd980095-04b7-4d21-ae58-ffcdef805656",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-cd980095-04b7-4d21-ae58-ffcdef805656",
+      "sourceId": "dma-dk-9fd52af7-5685-4612-b7b3-bc6f46f3143d",
       "warningNumber": "undefined",
       "status": "active",
-      "publishedAt": "2026-12-12T00:21:51.000Z",
-      "updatedAt": "2026-12-12T00:21:51.000Z",
-      "titleIs": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
-      "titleEn": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
-      "bodyIs": "14 December 2026, hours 08:00 - 18:00.\n15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
-      "bodyEn": "14 December 2026, hours 08:00 - 18:00.\n15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 56.545,
-            "longitude": 10.523883333333334
-          },
-          {
-            "latitude": 56.518233333333335,
-            "longitude": 10.425616666666667
-          },
-          {
-            "latitude": 56.518233333333335,
-            "longitude": 10.411133333333334
-          },
-          {
-            "latitude": 56.5825,
-            "longitude": 10.3875
-          },
-          {
-            "latitude": 56.55971666666667,
-            "longitude": 10.510833333333334
-          },
-          {
-            "latitude": 56.545,
-            "longitude": 10.523883333333334
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-db426382-0a29-46cc-89bf-effd7977b07e",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-db426382-0a29-46cc-89bf-effd7977b07e",
-      "warningNumber": "Local Warning-302-26",
-      "status": "active",
-      "publishedAt": "2026-12-11T11:40:00.000Z",
-      "updatedAt": "2026-12-11T11:40:00.000Z",
-      "titleIs": "Local Warning-302-26 · Denmark. Kattegat. Randers Fjord. Udbyhøj. Uncharted obstruction.",
-      "titleEn": "Local Warning-302-26 · Denmark. Kattegat. Randers Fjord. Udbyhøj. Uncharted obstruction.",
-      "bodyIs": "Randers Fjord. Udbyhøj\nUncharted obstruction\nThe southwestern mole head at the entrance to Udbyhøj Syd Lystbådehavn in pos. 56° 36.4'N - 010° 18.1'E is damaged and constitutes an obstruction. The obstruction is marked by two orange balloons.\nMariners are advised to keep well clear.",
-      "bodyEn": "Randers Fjord. Udbyhøj\nUncharted obstruction\nThe southwestern mole head at the entrance to Udbyhøj Syd Lystbådehavn in pos. 56° 36.4'N - 010° 18.1'E is damaged and constitutes an obstruction. The obstruction is marked by two orange balloons.\nMariners are advised to keep well clear.",
-      "category": "other",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 56.60691608807909,
-            "longitude": 10.301582642857436
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-beae6789-2fcf-4866-9505-54fc6878f1d4",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-beae6789-2fcf-4866-9505-54fc6878f1d4",
-      "warningNumber": "undefined",
-      "status": "active",
-      "publishedAt": "2026-12-11T00:21:50.000Z",
-      "updatedAt": "2026-12-11T00:21:51.000Z",
+      "publishedAt": "2026-12-15T00:21:51.000Z",
+      "updatedAt": "2026-12-15T00:21:52.000Z",
       "titleIs": "undefined · Denmark. Kattegat. EK R 18 Jaegerspris. Firing exercises. Warning.",
       "titleEn": "undefined · Denmark. Kattegat. EK R 18 Jaegerspris. Firing exercises. Warning.",
-      "bodyIs": "14 December 2026, hours 09:00 - 16:00.\n15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
-      "bodyEn": "14 December 2026, hours 09:00 - 16:00.\n15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
+      "bodyIs": "15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
+      "bodyEn": "15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
       "category": "aid-to-navigation",
       "geometry": {
         "type": "polygon",
@@ -204,7 +76,135 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
+    },
+    {
+      "id": "dk-authority-dk-ec71f50a-005c-400e-a8f5-14b4c7ddea13",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-ec71f50a-005c-400e-a8f5-14b4c7ddea13",
+      "warningNumber": "undefined",
+      "status": "active",
+      "publishedAt": "2026-12-15T00:21:51.000Z",
+      "updatedAt": "2026-12-15T00:21:52.000Z",
+      "titleIs": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
+      "titleEn": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
+      "bodyIs": "15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
+      "bodyEn": "15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.545,
+            "longitude": 10.523883333333334
+          },
+          {
+            "latitude": 56.518233333333335,
+            "longitude": 10.425616666666667
+          },
+          {
+            "latitude": 56.518233333333335,
+            "longitude": 10.411133333333334
+          },
+          {
+            "latitude": 56.5825,
+            "longitude": 10.3875
+          },
+          {
+            "latitude": 56.55971666666667,
+            "longitude": 10.510833333333334
+          },
+          {
+            "latitude": 56.545,
+            "longitude": 10.523883333333334
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
+    },
+    {
+      "id": "dk-authority-dk-aa2e6dd7-2453-46c2-9734-cfdbfca83d04",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-aa2e6dd7-2453-46c2-9734-cfdbfca83d04",
+      "warningNumber": "Local Warning-303-26",
+      "status": "active",
+      "publishedAt": "2026-12-14T14:46:11.000Z",
+      "updatedAt": "2026-12-14T14:46:11.000Z",
+      "titleIs": "Local Warning-303-26 · Denmark. Kattegat. Ålbæk Havn. Reduced depth.",
+      "titleEn": "Local Warning-303-26 · Denmark. Kattegat. Ålbæk Havn. Reduced depth.",
+      "bodyIs": "Ålbæk Havn\nReduced depth\nWater depths down to 1.9m\nhave been observed\nin pos.\n57° 35.5'N - 010° 25.7'E\nin the entrance to Ålbæk Havn.\nMariners are advised to keep well clear.",
+      "bodyEn": "Ålbæk Havn\nReduced depth\nWater depths down to 1.9m\nhave been observed\nin pos.\n57° 35.5'N - 010° 25.7'E\nin the entrance to Ålbæk Havn.\nMariners are advised to keep well clear.",
+      "category": "other",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 57.5924,
+            "longitude": 10.429133333333333
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
+    },
+    {
+      "id": "dk-authority-dk-8916dc48-52e4-4567-a1c8-53ba2476ac85",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-8916dc48-52e4-4567-a1c8-53ba2476ac85",
+      "warningNumber": "NW-483-26",
+      "status": "active",
+      "publishedAt": "2026-12-14T13:26:01.000Z",
+      "updatedAt": "2026-12-14T13:26:01.000Z",
+      "titleIs": "NW-483-26 · Denmark. DGPS unreliable.",
+      "titleEn": "NW-483-26 · Denmark. DGPS unreliable.",
+      "bodyIs": "DGPS unreliable\nBlåvand\nDGPS-station\nin pos. 55° 33.5'N - 008° 05.0'E\nand frequency 290.0 kHz\nis unreliable\nthe 15 th December 2026 from 1100 to 1400 UTC.",
+      "bodyEn": "DGPS unreliable\nBlåvand\nDGPS-station\nin pos. 55° 33.5'N - 008° 05.0'E\nand frequency 290.0 kHz\nis unreliable\nthe 15 th December 2026 from 1100 to 1400 UTC.",
+      "category": "other",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 55.5578498840332,
+            "longitude": 8.08320140838623
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
+    },
+    {
+      "id": "dk-authority-dk-db426382-0a29-46cc-89bf-effd7977b07e",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-db426382-0a29-46cc-89bf-effd7977b07e",
+      "warningNumber": "Local Warning-302-26",
+      "status": "active",
+      "publishedAt": "2026-12-11T11:40:00.000Z",
+      "updatedAt": "2026-12-11T11:40:00.000Z",
+      "titleIs": "Local Warning-302-26 · Denmark. Kattegat. Randers Fjord. Udbyhøj. Uncharted obstruction.",
+      "titleEn": "Local Warning-302-26 · Denmark. Kattegat. Randers Fjord. Udbyhøj. Uncharted obstruction.",
+      "bodyIs": "Randers Fjord. Udbyhøj\nUncharted obstruction\nThe southwestern mole head at the entrance to Udbyhøj Syd Lystbådehavn in pos. 56° 36.4'N - 010° 18.1'E is damaged and constitutes an obstruction. The obstruction is marked by two orange balloons.\nMariners are advised to keep well clear.",
+      "bodyEn": "Randers Fjord. Udbyhøj\nUncharted obstruction\nThe southwestern mole head at the entrance to Udbyhøj Syd Lystbådehavn in pos. 56° 36.4'N - 010° 18.1'E is damaged and constitutes an obstruction. The obstruction is marked by two orange balloons.\nMariners are advised to keep well clear.",
+      "category": "other",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 56.60691608807909,
+            "longitude": 10.301582642857436
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-1f9d50f4-6837-457c-a0d3-21c1b675563e",
@@ -231,7 +231,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-bec3079e-ffad-46b1-abb7-f1120a627d06",
@@ -258,7 +258,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-28e18716-7df2-4d82-9019-fc25a0228db0",
@@ -285,7 +285,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-cc983801-03f5-47b8-9f22-4778d15e5114",
@@ -312,7 +312,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-8e5608ea-24e5-4e95-b458-d4499a67080a",
@@ -339,7 +339,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-ac0c807c-eb2c-46dd-8622-ed2d47fb43e4",
@@ -366,7 +366,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-25e829d6-452f-46a2-b2ca-ff2e6de34442",
@@ -393,7 +393,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-04ba2cd2-d5d5-4d64-b2d6-6ef1d70f3038",
@@ -424,109 +424,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-8f9d9a27-e326-4a48-8d4d-2e009012985e",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-8f9d9a27-e326-4a48-8d4d-2e009012985e",
-      "warningNumber": "undefined",
-      "status": "active",
-      "publishedAt": "2026-12-04T00:21:50.000Z",
-      "updatedAt": "2026-12-04T00:21:51.000Z",
-      "titleIs": "undefined · Denmark. The Baltic Sea. EK D 396 Hullebaek. Firing exercises. Warning.",
-      "titleEn": "undefined · Denmark. The Baltic Sea. EK D 396 Hullebaek. Firing exercises. Warning.",
-      "bodyIs": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice at position:\n55° 01'N - 014° 55'E.\nThe firing practice area covers two areas: Hullebæk (inner area) and Raghammer Odde (outer area). When firing is practiced in Raghammer Odde, firing is practiced in both areas.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
-      "bodyEn": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice at position:\n55° 01'N - 014° 55'E.\nThe firing practice area covers two areas: Hullebæk (inner area) and Raghammer Odde (outer area). When firing is practiced in Raghammer Odde, firing is practiced in both areas.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 54.98,
-            "longitude": 14.97945
-          },
-          {
-            "latitude": 54.970283333333334,
-            "longitude": 14.90305
-          },
-          {
-            "latitude": 55.008716666666665,
-            "longitude": 14.84575
-          },
-          {
-            "latitude": 55.024483333333336,
-            "longitude": 14.917833333333334
-          },
-          {
-            "latitude": 55.016983333333336,
-            "longitude": 14.945533333333334
-          },
-          {
-            "latitude": 54.98,
-            "longitude": 14.97945
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
-    },
-    {
-      "id": "dk-authority-dk-d1d2fb22-e25e-4fc3-b772-d2ae581c21ac",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-d1d2fb22-e25e-4fc3-b772-d2ae581c21ac",
-      "warningNumber": "undefined",
-      "status": "active",
-      "publishedAt": "2026-12-04T00:21:50.000Z",
-      "updatedAt": "2026-12-04T00:21:51.000Z",
-      "titleIs": "undefined · Denmark. The Baltic Sea. EK D 395 Raghammer. Firing exercises. Warning.",
-      "titleEn": "undefined · Denmark. The Baltic Sea. EK D 395 Raghammer. Firing exercises. Warning.",
-      "bodyIs": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n55° 01'N - 014° 55'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
-      "bodyEn": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n55° 01'N - 014° 55'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
-      "category": "aid-to-navigation",
-      "geometry": {
-        "type": "polygon",
-        "coordinates": [
-          {
-            "latitude": 54.931583333333336,
-            "longitude": 15.064916666666667
-          },
-          {
-            "latitude": 54.907783333333334,
-            "longitude": 14.91555
-          },
-          {
-            "latitude": 54.948366666666665,
-            "longitude": 14.773083333333334
-          },
-          {
-            "latitude": 55.01518333333333,
-            "longitude": 14.749216666666667
-          },
-          {
-            "latitude": 55.03798333333334,
-            "longitude": 14.888016666666667
-          },
-          {
-            "latitude": 55.003566666666664,
-            "longitude": 15.032583333333333
-          },
-          {
-            "latitude": 54.931583333333336,
-            "longitude": 15.064916666666667
-          },
-          {
-            "latitude": 54.931583333333336,
-            "longitude": 15.064916666666667
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-03388d89-3926-49ee-a012-95c4e078849c",
@@ -577,7 +475,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-68d5f5aa-2a91-40db-b75c-140a9e175443",
@@ -632,7 +530,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-b053b079-81e8-4900-a7e9-e330aee40d39",
@@ -659,7 +557,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-5de97a6f-3d09-42c1-9d30-5db300053211",
@@ -686,7 +584,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-4fa9be1a-9fe2-4dd9-bab5-b2570d19dcba",
@@ -717,7 +615,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-be58dbe0-06fc-4d0d-8b5c-a6c24ff459fc",
@@ -744,7 +642,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-8a6273b0-5fd7-4ec0-a395-d7a97b1c5382",
@@ -771,7 +669,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-5187a99a-8aa6-4032-b0e0-e1ebade2c189",
@@ -798,7 +696,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-477dba3d-a2e1-491a-957e-55304c8710a7",
@@ -825,7 +723,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-8ca8833f-1edc-4414-aaf8-9ce0d1b12261",
@@ -852,7 +750,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-8b7ff794-c109-4b61-8d0b-5cfe5518b52a",
@@ -879,7 +777,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-678f3498-f971-4ba9-b9ce-f28f1885f76a",
@@ -906,7 +804,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-3a279d6c-04a4-4633-93ff-a1ec2327b3a9",
@@ -933,7 +831,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-a878edce-c12a-4e23-9387-acff715c637d",
@@ -960,7 +858,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-4042d12f-3756-4047-96b2-b200c0be5d1c",
@@ -987,7 +885,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-d606911e-a29e-4ef8-bc59-bb5c622bc3bb",
@@ -1014,7 +912,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-c2b6072c-a2ac-4cbd-ad6d-076c905858c6",
@@ -1041,7 +939,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-a2c25855-f282-4bd8-a440-553761d5d341",
@@ -1068,7 +966,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-36077df1-07dd-426f-b4cb-22672cb01f1d",
@@ -1095,7 +993,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.679Z"
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
     },
     {
       "id": "dk-authority-dk-c7990a3e-47c1-4100-943a-ece85034a8a1",
@@ -1117,6 +1015,53 @@
           {
             "latitude": 56.48866504581321,
             "longitude": 6.497750279108684
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-15T00:45:56.807Z"
+    },
+    {
+      "id": "dk-authority-dk-cd980095-04b7-4d21-ae58-ffcdef805656",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-cd980095-04b7-4d21-ae58-ffcdef805656",
+      "warningNumber": "undefined",
+      "status": "inactive",
+      "publishedAt": "2026-12-12T00:21:51.000Z",
+      "updatedAt": "2026-12-12T00:21:51.000Z",
+      "titleIs": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
+      "titleEn": "undefined · Denmark. Kattegat. EK R 45 Hevring. Firing exercises. Warning.",
+      "bodyIs": "14 December 2026, hours 08:00 - 18:00.\n15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
+      "bodyEn": "14 December 2026, hours 08:00 - 18:00.\n15 December 2026, hours 08:00 - 22:00.\n16 December 2026, hours 08:00 - 18:00.\n17 December 2026, hours 08:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n56° 32'N - 010° 26'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice and until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light (60 flashes per minute) is lit on the eastern signal mast.\nA sphere is hoisted on the western signal mast.\nb)\nIn darkness, a light is lit on the eastern signal mast displaying a red and white alternating flash (30 flashes per minute).\n56 ° 31,35'N - 010 ° 26,45'E, eastern signal mast.\n56 ° 31,88'N - 010 ° 24,35'E, w estern signal mast.\nDuring the period from 1 April to 15 November, supplementary marks are established consisting of posts with prohibition signs along the eastern and western limits extending till about 300 m off the coast. Information about firing practices is available from Camp Hevring, tel. +45 7283 9689 / +45 2542 5815 or from www.forsvaret.dk .\nWarnings about firing exercises at sea, can furthermore be obtained at www.soefartsstyrelsen.dk and, about firing exercises on land; at https://www.forsvaret.dk/da/oevelsesaktiviteter/\nSource: DC DNK December 2025\nCharts: 111, 122, 102, 100",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 56.545,
+            "longitude": 10.523883333333334
+          },
+          {
+            "latitude": 56.518233333333335,
+            "longitude": 10.425616666666667
+          },
+          {
+            "latitude": 56.518233333333335,
+            "longitude": 10.411133333333334
+          },
+          {
+            "latitude": 56.5825,
+            "longitude": 10.3875
+          },
+          {
+            "latitude": 56.55971666666667,
+            "longitude": 10.510833333333334
+          },
+          {
+            "latitude": 56.545,
+            "longitude": 10.523883333333334
           }
         ]
       },
@@ -1260,6 +1205,81 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-12-11T02:30:31.539Z"
+    },
+    {
+      "id": "dk-authority-dk-beae6789-2fcf-4866-9505-54fc6878f1d4",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-beae6789-2fcf-4866-9505-54fc6878f1d4",
+      "warningNumber": "undefined",
+      "status": "inactive",
+      "publishedAt": "2026-12-11T00:21:50.000Z",
+      "updatedAt": "2026-12-11T00:21:51.000Z",
+      "titleIs": "undefined · Denmark. Kattegat. EK R 18 Jaegerspris. Firing exercises. Warning.",
+      "titleEn": "undefined · Denmark. Kattegat. EK R 18 Jaegerspris. Firing exercises. Warning.",
+      "bodyIs": "14 December 2026, hours 09:00 - 16:00.\n15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
+      "bodyEn": "14 December 2026, hours 09:00 - 16:00.\n15 December 2026, hours 09:00 - 16:00.\nFiring exercises. Warning.\nIn connection with firing practices in EK R 18 Jægerspris, a temporary prohibited area is established on the sea off the firing practice area in position:\n55° 52'N - 011° 57'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted and a white, flashing light is lit (60 flashes per minute) on signal mast 1 and 3.\nb)\n30 minutes before sunset, lights displaying a red and white alternating flash (30 flashes per minute) are lit on signal masts 1 and 3.\n55 ° 51,57'N - 011 ° 57,33'E, Signal mast 1 - at the coast at observationspost Syd.\n55 ° 54,00'N - 011 ° 55,54 ' E, Signal mast 3 - at the coast of Storehøj.\nInformation about firing practices is available from Camp Jægerspris, tel. +45 7283 9730 or from\nhttps://forsvaret.dk/da/oevelsesaktiviteter or over VHF radio. Call name: Jægerspris. Call channel: 16. Conversation channels: 6, 8, and 67. The radio and telephone are open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 117, 116",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.82839999999999,
+            "longitude": 11.868583333333333
+          },
+          {
+            "latitude": 55.892499999999984,
+            "longitude": 11.837216666666666
+          },
+          {
+            "latitude": 55.91543333333334,
+            "longitude": 11.863166666666666
+          },
+          {
+            "latitude": 55.89661666666666,
+            "longitude": 11.936166666666669
+          },
+          {
+            "latitude": 55.85803333333334,
+            "longitude": 11.964783333333333
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          },
+          {
+            "latitude": 55.8434,
+            "longitude": 11.96485
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-14T22:23:21.679Z"
     },
     {
       "id": "dk-authority-dk-df069e76-ab6e-4c25-8333-84511cd36ad3",
@@ -2730,6 +2750,108 @@
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "fetchedAt": "2026-12-07T13:22:31.301Z"
+    },
+    {
+      "id": "dk-authority-dk-8f9d9a27-e326-4a48-8d4d-2e009012985e",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-8f9d9a27-e326-4a48-8d4d-2e009012985e",
+      "warningNumber": "undefined",
+      "status": "inactive",
+      "publishedAt": "2026-12-04T00:21:50.000Z",
+      "updatedAt": "2026-12-04T00:21:51.000Z",
+      "titleIs": "undefined · Denmark. The Baltic Sea. EK D 396 Hullebaek. Firing exercises. Warning.",
+      "titleEn": "undefined · Denmark. The Baltic Sea. EK D 396 Hullebaek. Firing exercises. Warning.",
+      "bodyIs": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice at position:\n55° 01'N - 014° 55'E.\nThe firing practice area covers two areas: Hullebæk (inner area) and Raghammer Odde (outer area). When firing is practiced in Raghammer Odde, firing is practiced in both areas.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
+      "bodyEn": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice at position:\n55° 01'N - 014° 55'E.\nThe firing practice area covers two areas: Hullebæk (inner area) and Raghammer Odde (outer area). When firing is practiced in Raghammer Odde, firing is practiced in both areas.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 54.98,
+            "longitude": 14.97945
+          },
+          {
+            "latitude": 54.970283333333334,
+            "longitude": 14.90305
+          },
+          {
+            "latitude": 55.008716666666665,
+            "longitude": 14.84575
+          },
+          {
+            "latitude": 55.024483333333336,
+            "longitude": 14.917833333333334
+          },
+          {
+            "latitude": 55.016983333333336,
+            "longitude": 14.945533333333334
+          },
+          {
+            "latitude": 54.98,
+            "longitude": 14.97945
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-14T22:23:21.679Z"
+    },
+    {
+      "id": "dk-authority-dk-d1d2fb22-e25e-4fc3-b772-d2ae581c21ac",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-d1d2fb22-e25e-4fc3-b772-d2ae581c21ac",
+      "warningNumber": "undefined",
+      "status": "inactive",
+      "publishedAt": "2026-12-04T00:21:50.000Z",
+      "updatedAt": "2026-12-04T00:21:51.000Z",
+      "titleIs": "undefined · Denmark. The Baltic Sea. EK D 395 Raghammer. Firing exercises. Warning.",
+      "titleEn": "undefined · Denmark. The Baltic Sea. EK D 395 Raghammer. Firing exercises. Warning.",
+      "bodyIs": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n55° 01'N - 014° 55'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
+      "bodyEn": "14 December 2026, hours 08:00 - 01:00.\n15 December 2026, hours 08:00 - 01:00.\nFiring exercises. Warning.\nIn connection with firing practices, a temporary prohibited area is established on the sea off the firing practice area at position:\n55° 01'N - 014° 55'E.\nDuring firing practices, all navigation, anchoring and fishing are prohibited in the area.\nInformation about firing practices is given by displaying the following signals from one hour before the start of the firing practice until its end:\na)\nBy daylight, a sphere is hoisted at signal mast 1 and 2.\nIn addition, a white, flashing light is lit on both signal masts (60 flashes per minute).\nb)\nIn darkness, lights displaying a red and a white alternating flash are lit on both signal masts (30 flashes per minute).\n55 ° 01,38'N - 014 ° 54,48'E, signal mast 1.\n55 ° 00,39'N - 014 ° 57,31'E, signal mast 2.\nInformation about firing practices is available from the safety office, tel. +45 5697 8106 / +45 2010 6551, or over VHF radio. Call name: Raghammer. Call channel: 16. Conversation channels: 6, 8 and 77. The radio is open from one hour before the start of the firing practice and until its end.\nSource: DC DNK December 2025\nCharts: 189, 188",
+      "category": "aid-to-navigation",
+      "geometry": {
+        "type": "polygon",
+        "coordinates": [
+          {
+            "latitude": 54.931583333333336,
+            "longitude": 15.064916666666667
+          },
+          {
+            "latitude": 54.907783333333334,
+            "longitude": 14.91555
+          },
+          {
+            "latitude": 54.948366666666665,
+            "longitude": 14.773083333333334
+          },
+          {
+            "latitude": 55.01518333333333,
+            "longitude": 14.749216666666667
+          },
+          {
+            "latitude": 55.03798333333334,
+            "longitude": 14.888016666666667
+          },
+          {
+            "latitude": 55.003566666666664,
+            "longitude": 15.032583333333333
+          },
+          {
+            "latitude": 54.931583333333336,
+            "longitude": 15.064916666666667
+          },
+          {
+            "latitude": 54.931583333333336,
+            "longitude": 15.064916666666667
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-14T22:23:21.679Z"
     },
     {
       "id": "dk-authority-dk-3d3fbf3c-c1b6-4df3-83ee-ec45806fc08c",
@@ -42717,7 +42839,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.667Z"
+      "fetchedAt": "2026-12-15T00:45:56.800Z"
     },
     {
       "id": "dk-authority-gl-99f034e2-f47b-4118-8179-485146cf1dbe",
@@ -42756,7 +42878,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-14T22:23:21.667Z"
+      "fetchedAt": "2026-12-15T00:45:56.800Z"
     },
     {
       "id": "dk-authority-gl-ab862d06-cd1a-4bd5-8ddb-fa2d08372f64",
@@ -43219,7 +43341,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20563",
@@ -43241,7 +43363,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20540",
@@ -43263,7 +43385,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20176",
@@ -43290,7 +43412,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20562",
@@ -43312,7 +43434,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20539",
@@ -43334,7 +43456,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20538",
@@ -43361,7 +43483,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20338",
@@ -43388,7 +43510,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20333",
@@ -43410,7 +43532,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20282",
@@ -43437,7 +43559,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20174",
@@ -43464,7 +43586,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20163",
@@ -43486,7 +43608,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20164",
@@ -43508,7 +43630,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20047",
@@ -43535,7 +43657,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20046",
@@ -43574,7 +43696,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20030",
@@ -43601,7 +43723,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-20025",
@@ -43623,7 +43745,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19714",
@@ -43650,7 +43772,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19628",
@@ -43677,7 +43799,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19622",
@@ -43794,7 +43916,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19599",
@@ -43821,7 +43943,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19574",
@@ -43843,7 +43965,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19569",
@@ -43865,7 +43987,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19561",
@@ -43892,7 +44014,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19560",
@@ -43919,7 +44041,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19541",
@@ -43941,7 +44063,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19494",
@@ -43963,7 +44085,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19318",
@@ -43990,7 +44112,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19212",
@@ -44012,7 +44134,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19156",
@@ -44034,7 +44156,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19154",
@@ -44061,7 +44183,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19105",
@@ -44088,7 +44210,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19093",
@@ -44115,7 +44237,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19063",
@@ -44142,7 +44264,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-19019",
@@ -44164,7 +44286,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18938",
@@ -44191,7 +44313,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18883",
@@ -44218,7 +44340,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18706",
@@ -44245,7 +44367,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18705",
@@ -44267,7 +44389,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18704",
@@ -44289,7 +44411,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18703",
@@ -44316,7 +44438,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18702",
@@ -44343,7 +44465,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18701",
@@ -44378,7 +44500,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18700",
@@ -44405,7 +44527,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18699",
@@ -44432,7 +44554,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18698",
@@ -44459,7 +44581,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18697",
@@ -44486,7 +44608,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18696",
@@ -44513,7 +44635,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18694",
@@ -44540,7 +44662,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18695",
@@ -44567,7 +44689,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18693",
@@ -44594,7 +44716,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18692",
@@ -44621,7 +44743,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18691",
@@ -44643,7 +44765,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18690",
@@ -44670,7 +44792,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18689",
@@ -44697,7 +44819,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18688",
@@ -44719,7 +44841,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18687",
@@ -44746,7 +44868,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18686",
@@ -44768,7 +44890,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18685",
@@ -44795,7 +44917,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18684",
@@ -44817,7 +44939,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18683",
@@ -44844,7 +44966,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18682",
@@ -44871,7 +44993,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18681",
@@ -44902,7 +45024,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18680",
@@ -44929,7 +45051,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     },
     {
       "id": "is-lhg-warning-18679",
@@ -44951,7 +45073,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-14T22:23:22.089Z"
+      "fetchedAt": "2026-12-15T00:45:57.313Z"
     }
   ]
 }
