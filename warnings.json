@@ -1,35 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:21:41.711Z",
-  "version": "71861ed7d86213eb98e2696acc5a1cccc25c4f0dd3d422b1bf83740fd719aad3",
+  "generatedAt": "2026-12-28T21:20:04.669Z",
+  "version": "654d4e0ccb4f2ad3f6324ac9dce7cbb2c11991fd1e5ffbb150d2608161c79dbd",
   "records": [
-    {
-      "id": "dk-authority-dk-926c12bb-48f0-4ffa-a87b-8b4efc60008f",
-      "authority": "Danish Maritime Authority",
-      "country": "DK",
-      "sourceId": "dma-dk-926c12bb-48f0-4ffa-a87b-8b4efc60008f",
-      "warningNumber": "Local Warning-307-26",
-      "status": "active",
-      "publishedAt": "2026-12-28T09:01:43.000Z",
-      "updatedAt": "2026-12-28T09:18:01.000Z",
-      "titleIs": "Local Warning-307-26 · Denmark. Kattegat. Torup Flak. Green buoy adrift.",
-      "titleEn": "Local Warning-307-26 · Denmark. Kattegat. Torup Flak. Green buoy adrift.",
-      "bodyIs": "Torup Flak\nGreen buoy adrift\nA green buoy\nhas been observed adrift\nin pos.\n56° 01.2'N - 011° 56.6'E\nthe 28 th December 2026 at 0900 UTC.\nCancel this warning the 28 th December 2026 at 2100 UTC.",
-      "bodyEn": "Torup Flak\nGreen buoy adrift\nA green buoy\nhas been observed adrift\nin pos.\n56° 01.2'N - 011° 56.6'E\nthe 28 th December 2026 at 0900 UTC.\nCancel this warning the 28 th December 2026 at 2100 UTC.",
-      "category": "drifting-hazard",
-      "geometry": {
-        "type": "point",
-        "coordinates": [
-          {
-            "latitude": 56.02000000000001,
-            "longitude": 11.943333333333333
-          }
-        ]
-      },
-      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
-    },
     {
       "id": "dk-authority-dk-16ab011c-2174-4ebd-ae70-859582477287",
       "authority": "Danish Maritime Authority",
@@ -55,7 +28,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-aca904b2-7e05-45bc-b7b1-074a9df203b3",
@@ -82,7 +55,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-1222777f-cd4e-4c95-8550-204c3d996f7f",
@@ -109,7 +82,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-f1143ce0-d26f-4200-81b9-caaec845b8b8",
@@ -136,7 +109,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-aa2e6dd7-2453-46c2-9734-cfdbfca83d04",
@@ -163,7 +136,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-db426382-0a29-46cc-89bf-effd7977b07e",
@@ -190,7 +163,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-bec3079e-ffad-46b1-abb7-f1120a627d06",
@@ -217,7 +190,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-28e18716-7df2-4d82-9019-fc25a0228db0",
@@ -244,7 +217,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-cc983801-03f5-47b8-9f22-4778d15e5114",
@@ -271,7 +244,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-8e5608ea-24e5-4e95-b458-d4499a67080a",
@@ -298,7 +271,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-04ba2cd2-d5d5-4d64-b2d6-6ef1d70f3038",
@@ -329,7 +302,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-b053b079-81e8-4900-a7e9-e330aee40d39",
@@ -356,7 +329,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-5de97a6f-3d09-42c1-9d30-5db300053211",
@@ -383,7 +356,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-8a6273b0-5fd7-4ec0-a395-d7a97b1c5382",
@@ -410,7 +383,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-5187a99a-8aa6-4032-b0e0-e1ebade2c189",
@@ -437,7 +410,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-477dba3d-a2e1-491a-957e-55304c8710a7",
@@ -464,7 +437,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-8b7ff794-c109-4b61-8d0b-5cfe5518b52a",
@@ -491,7 +464,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-3a279d6c-04a4-4633-93ff-a1ec2327b3a9",
@@ -518,7 +491,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-4042d12f-3756-4047-96b2-b200c0be5d1c",
@@ -545,7 +518,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-36077df1-07dd-426f-b4cb-22672cb01f1d",
@@ -572,7 +545,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.594Z"
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
     },
     {
       "id": "dk-authority-dk-c7990a3e-47c1-4100-943a-ece85034a8a1",
@@ -594,6 +567,33 @@
           {
             "latitude": 56.48866504581321,
             "longitude": 6.497750279108684
+          }
+        ]
+      },
+      "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
+      "fetchedAt": "2026-12-28T21:20:06.149Z"
+    },
+    {
+      "id": "dk-authority-dk-926c12bb-48f0-4ffa-a87b-8b4efc60008f",
+      "authority": "Danish Maritime Authority",
+      "country": "DK",
+      "sourceId": "dma-dk-926c12bb-48f0-4ffa-a87b-8b4efc60008f",
+      "warningNumber": "Local Warning-307-26",
+      "status": "inactive",
+      "publishedAt": "2026-12-28T09:01:43.000Z",
+      "updatedAt": "2026-12-28T09:18:01.000Z",
+      "titleIs": "Local Warning-307-26 · Denmark. Kattegat. Torup Flak. Green buoy adrift.",
+      "titleEn": "Local Warning-307-26 · Denmark. Kattegat. Torup Flak. Green buoy adrift.",
+      "bodyIs": "Torup Flak\nGreen buoy adrift\nA green buoy\nhas been observed adrift\nin pos.\n56° 01.2'N - 011° 56.6'E\nthe 28 th December 2026 at 0900 UTC.\nCancel this warning the 28 th December 2026 at 2100 UTC.",
+      "bodyEn": "Torup Flak\nGreen buoy adrift\nA green buoy\nhas been observed adrift\nin pos.\n56° 01.2'N - 011° 56.6'E\nthe 28 th December 2026 at 0900 UTC.\nCancel this warning the 28 th December 2026 at 2100 UTC.",
+      "category": "drifting-hazard",
+      "geometry": {
+        "type": "point",
+        "coordinates": [
+          {
+            "latitude": 56.02000000000001,
+            "longitude": 11.943333333333333
           }
         ]
       },
@@ -43558,7 +43558,7 @@
       },
       "sourceUrlIs": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
       "sourceUrlEn": "https://www.dma.dk/safety-at-sea/navigational-information/nautical-information",
-      "fetchedAt": "2026-12-28T14:21:42.599Z"
+      "fetchedAt": "2026-12-28T21:20:06.120Z"
     },
     {
       "id": "dk-authority-gl-8eb3272a-dff1-4ac9-8e53-62d69d260192",
@@ -44294,7 +44294,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20723",
@@ -44321,7 +44321,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20714",
@@ -44348,7 +44348,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20712",
@@ -44375,7 +44375,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20671",
@@ -44402,7 +44402,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20662",
@@ -44429,7 +44429,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20564",
@@ -44456,7 +44456,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20563",
@@ -44478,7 +44478,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20540",
@@ -44500,7 +44500,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20176",
@@ -44527,7 +44527,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20713",
@@ -44554,7 +44554,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20645",
@@ -44608,7 +44608,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20586",
@@ -44657,7 +44657,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20539",
@@ -44679,7 +44679,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20538",
@@ -44706,7 +44706,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20338",
@@ -44733,7 +44733,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20333",
@@ -44755,7 +44755,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20282",
@@ -44782,7 +44782,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20174",
@@ -44809,7 +44809,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20163",
@@ -44831,7 +44831,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20164",
@@ -44853,7 +44853,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20047",
@@ -44880,7 +44880,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20046",
@@ -44919,7 +44919,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20030",
@@ -44946,7 +44946,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-20025",
@@ -44968,7 +44968,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19714",
@@ -44995,7 +44995,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19628",
@@ -45022,7 +45022,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19622",
@@ -45139,7 +45139,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19599",
@@ -45166,7 +45166,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19574",
@@ -45188,7 +45188,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19569",
@@ -45210,7 +45210,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19561",
@@ -45237,7 +45237,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19560",
@@ -45264,7 +45264,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19541",
@@ -45286,7 +45286,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19494",
@@ -45308,7 +45308,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19318",
@@ -45335,7 +45335,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19212",
@@ -45357,7 +45357,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19156",
@@ -45379,7 +45379,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19154",
@@ -45406,7 +45406,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19105",
@@ -45433,7 +45433,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19093",
@@ -45460,7 +45460,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19063",
@@ -45487,7 +45487,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-19019",
@@ -45509,7 +45509,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18938",
@@ -45536,7 +45536,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18883",
@@ -45563,7 +45563,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18706",
@@ -45590,7 +45590,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18705",
@@ -45612,7 +45612,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18704",
@@ -45634,7 +45634,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18703",
@@ -45661,7 +45661,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18702",
@@ -45688,7 +45688,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18701",
@@ -45723,7 +45723,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18700",
@@ -45750,7 +45750,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18699",
@@ -45777,7 +45777,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18698",
@@ -45804,7 +45804,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18697",
@@ -45831,7 +45831,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18696",
@@ -45858,7 +45858,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18694",
@@ -45885,7 +45885,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18695",
@@ -45912,7 +45912,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18693",
@@ -45939,7 +45939,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18692",
@@ -45966,7 +45966,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18691",
@@ -45988,7 +45988,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18690",
@@ -46015,7 +46015,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18689",
@@ -46042,7 +46042,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18688",
@@ -46064,7 +46064,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18687",
@@ -46091,7 +46091,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18686",
@@ -46113,7 +46113,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18685",
@@ -46140,7 +46140,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18684",
@@ -46162,7 +46162,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18683",
@@ -46189,7 +46189,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18682",
@@ -46216,7 +46216,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18681",
@@ -46247,7 +46247,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18680",
@@ -46274,7 +46274,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     },
     {
       "id": "is-lhg-warning-18679",
@@ -46296,7 +46296,7 @@
       },
       "sourceUrlIs": "https://www.lhg.is/siglingaoryggi/tilkynningar-til-sjofarenda/siglingavidvaranir/",
       "sourceUrlEn": "https://www.lhg.is/en/jrcc-iceland/navigational-warnings/",
-      "fetchedAt": "2026-12-28T14:21:42.833Z"
+      "fetchedAt": "2026-12-28T21:20:06.343Z"
     }
   ]
 }
